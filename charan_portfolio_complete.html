@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Charan Kumar Reddy Kondavaripalli, AI and Machine Learning engineer building production-ready AI and full-stack applications.">
+  <title>Charan Kumar Reddy | AI & ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --ink: #171717;
+      --muted: #5f6368;
+      --faint: #e7e9e8;
+      --paper: #fbfcfb;
+      --panel: #ffffff;
+      --accent: #0f766e;
+      --accent-strong: #115e59;
+      --accent-soft: #d8f3ef;
+      --line: rgba(23, 23, 23, 0.14);
+      --shadow: 0 18px 55px rgba(23, 23, 23, 0.09);
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --mono: "JetBrains Mono", Consolas, monospace;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--sans);
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(15, 118, 110, 0.05) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(15, 118, 110, 0.05) 1px, transparent 1px),
+        var(--paper);
+      background-size: 46px 46px;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-shell {
+      width: min(1180px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(251, 252, 251, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 18px;
+      box-shadow: 5px 5px 0 var(--accent-soft);
+    }
+
+    .brand span:last-child {
+      max-width: 240px;
+      line-height: 1.15;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 0 12px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      outline: none;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.28fr) minmax(300px, 0.72fr);
+      gap: 40px;
+      align-items: stretch;
+      padding: 70px 0 44px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: var(--accent-strong);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      max-width: 820px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(3.25rem, 9vw, 7rem);
+      line-height: 0.92;
+      letter-spacing: -0.05em;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero-copy {
+      max-width: 610px;
+      margin: 24px 0 0;
+      color: #2f3433;
+      font-size: clamp(1.03rem, 2vw, 1.22rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+    }
+
+    .button.primary {
+      background: var(--ink);
+      color: var(--panel);
+      box-shadow: 6px 6px 0 var(--accent);
+    }
+
+    .button.secondary {
+      background: var(--panel);
+      color: var(--ink);
+      box-shadow: 6px 6px 0 var(--accent-soft);
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translate(-2px, -2px);
+      outline: none;
+    }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 430px;
+      padding: 24px;
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card::before {
+      content: "CKR";
+      position: absolute;
+      right: -26px;
+      bottom: -48px;
+      color: rgba(15, 118, 110, 0.1);
+      font-family: var(--serif);
+      font-size: 9.2rem;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.08em;
+    }
+
+    .status {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(15, 118, 110, 0.14);
+    }
+
+    .hero-facts {
+      position: relative;
+      display: grid;
+      gap: 14px;
+      margin: 28px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-facts li {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .fact-label {
+      display: block;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .fact-value {
+      display: block;
+      margin-top: 2px;
+      font-weight: 700;
+    }
+
+    .quick-links {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .quick-links a {
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      color: var(--muted);
+      background: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .quick-links a:hover,
+    .quick-links a:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent-strong);
+      outline: none;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 0 0 54px;
+    }
+
+    .stat {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.84);
+    }
+
+    .stat strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 1;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 54px 0;
+      border-top: 2px solid var(--ink);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    .section-heading p {
+      max-width: 420px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.22fr);
+      gap: 26px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      overflow: hidden;
+    }
+
+    .panel-title {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      color: var(--accent-strong);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .skill-block {
+      padding: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skill-block:last-child {
+      border-bottom: 0;
+    }
+
+    .skill-block h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .profile-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .profile-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .profile-link span:last-child {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .profile-link:hover,
+    .profile-link:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      outline: none;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      color: #2f3433;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .project-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .project {
+      display: grid;
+      grid-template-columns: 86px 1fr;
+      gap: 18px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .project-index {
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: 13px;
+    }
+
+    .project h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(1.35rem, 3vw, 2rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .project p {
+      margin: 10px 0 14px;
+      color: #343a39;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      overflow: hidden;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 24px;
+      padding: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timeline-item:last-child {
+      border-bottom: 0;
+    }
+
+    .timeline-date {
+      color: var(--accent-strong);
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .timeline h3 {
+      margin: 0 0 4px;
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .timeline .org {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .timeline ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: #343a39;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .cert {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .cert strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent-strong);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1.1fr);
+      gap: 30px;
+      align-items: center;
+      padding-bottom: 70px;
+    }
+
+    .contact h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 7vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.05em;
+    }
+
+    .contact h2 span {
+      color: var(--accent);
+    }
+
+    .contact p {
+      max-width: 470px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .contact-list {
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      background: var(--panel);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 14px;
+      padding: 18px;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+    }
+
+    .contact-row:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-row:hover,
+    .contact-row:focus-visible {
+      background: var(--accent-soft);
+      outline: none;
+    }
+
+    .contact-row span:first-child {
+      color: var(--accent-strong);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    @media (max-width: 920px) {
+      .site-shell {
+        width: min(100% - 28px, 760px);
+      }
+
+      .topbar-inner,
+      .section-heading,
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 10px;
+      }
+
+      .hero,
+      .grid-2,
+      .contact {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 42px;
+      }
+
+      .hero-card {
+        min-height: auto;
+      }
+
+      .stats,
+      .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 620px) {
+      .stats,
+      .cert-grid,
+      .project,
+      .timeline-item,
+      .contact-row {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: clamp(3rem, 16vw, 4.2rem);
+      }
+
+      .project {
+        gap: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="site-shell topbar-inner">
+      <a href="#top" class="brand" aria-label="Charan Kumar Reddy portfolio home">
+        <span class="brand-mark">CKR</span>
+        <span>Charan Kumar Reddy Kondavaripalli</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="site-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">AI &amp; Machine Learning Engineer</p>
+        <h1 id="hero-title">Charan <span>Kumar</span> Reddy</h1>
+        <p class="hero-copy">
+          I build intelligent systems where machine learning meets full-stack engineering:
+          generative AI workflows, model deployment, and production-ready applications.
+          I am currently an AI Trainee at Eduexpose Pvt. Ltd.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View projects &rarr;</a>
+          <a class="button secondary" href="mailto:charankumarreddy149@gmail.com">Get in touch</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Profile highlights">
+        <div class="status"><span class="status-dot" aria-hidden="true"></span> Open to internships and AI/ML opportunities</div>
+        <ul class="hero-facts">
+          <li>
+            <span class="fact-label">Location</span>
+            <span class="fact-value">Anantapur, Andhra Pradesh, India</span>
+          </li>
+          <li>
+            <span class="fact-label">Education</span>
+            <span class="fact-value">B.Tech in Artificial Intelligence &amp; Machine Learning, 2024-2028</span>
+          </li>
+          <li>
+            <span class="fact-label">Current Focus</span>
+            <span class="fact-value">Generative AI, ML systems, full-stack products</span>
+          </li>
+        </ul>
+        <div class="quick-links" aria-label="Coding and professional links">
+          <a href="https://github.com/reddycharankumar513-dotcom" target="_blank" rel="noopener">GitHub &nearr;</a>
+          <a href="https://www.linkedin.com/in/charan-kumar-reddy-kondavaripalli-a824a0336/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="stats" aria-label="Portfolio numbers">
+      <div class="stat"><strong>4</strong><span>Projects shipped</span></div>
+      <div class="stat"><strong>15+</strong><span>Certifications</span></div>
+      <div class="stat"><strong>7.49</strong><span>Current CGPA</span></div>
+      <div class="stat"><strong>2026</strong><span>AI trainee</span></div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <h2>Selected Projects</h2>
+        <p>Applied AI, data mining, mobile, desktop, and web engineering projects with practical product workflows.</p>
+      </div>
+
+      <div class="grid-2">
+        <aside id="skills" class="panel">
+          <div class="panel-title">Technical Skills</div>
+          <div class="skill-block">
+            <h3>Languages</h3>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3>Web &amp; Mobile</h3>
+            <div class="tags">
+              <span class="tag">React 18</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3>AI &amp; ML</h3>
+            <div class="tags">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Generative AI</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Gemini API</span>
+              <span class="tag">Claude API</span>
+              <span class="tag">Google AI Studio</span>
+            </div>
+          </div>
+          <div class="skill-block">
+            <h3>Data &amp; Platforms</h3>
+            <div class="tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Git</span>
+              <span class="tag">Google Cloud</span>
+            </div>
+          </div>
+          <div id="coding-profiles" class="panel-title">Coding Profiles</div>
+          <div class="skill-block">
+            <div class="profile-list">
+              <a class="profile-link" href="https://leetcode.com/u/charan2026/" target="_blank" rel="noopener">
+                <span>LeetCode</span>
+                <span>charan2026 &nearr;</span>
+              </a>
+              <a class="profile-link" href="https://www.hackerrank.com/profile/24b11ai195" target="_blank" rel="noopener">
+                <span>HackerRank</span>
+                <span>24b11ai195 &nearr;</span>
+              </a>
+              <a class="profile-link" href="https://www.codechef.com/users/charan70" target="_blank" rel="noopener">
+                <span>CodeChef</span>
+                <span>charan70 &nearr;</span>
+              </a>
+              <a class="profile-link" href="https://www.geeksforgeeks.org/profile/24b11az6df" target="_blank" rel="noopener">
+                <span>GeeksforGeeks</span>
+                <span>24b11az6df &nearr;</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="project-list">
+          <article class="project">
+            <div class="project-index">P-001</div>
+            <div>
+              <h3>Thunder Thursday Cultural Event Platform</h3>
+              <p>Mobile app with live voting, event registration, OTP login, and an admin panel for real-time cultural event management.</p>
+              <div class="tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">P-002</div>
+            <div>
+              <h3>Online Quiz App - MERN Stack</h3>
+              <p>Full-stack quiz platform with AI-driven eligibility scoring powered by Gemini and JWT-based role access control.</p>
+              <div class="tags">
+                <span class="tag">React 18</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">MongoDB Atlas</span>
+                <span class="tag">Gemini AI</span>
+                <span class="tag">JWT</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">P-003</div>
+            <div>
+              <h3>Bus Booking System - Java Desktop</h3>
+              <p>Desktop reservation system for route search, seat selection, booking management, and database-backed customer records.</p>
+              <div class="tags">
+                <span class="tag">Java Swing</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JDBC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">P-004</div>
+            <div>
+              <h3>Student Performance Tracker - Data Mining</h3>
+              <p>Applied KNN imputation and WEKA classification on 708 student records, with visual trend analysis and model benchmarking.</p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Google Colab</span>
+                <span class="tag">WEKA</span>
+                <span class="tag">KNN</span>
+                <span class="tag">Data Mining</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section">
+      <div class="section-heading">
+        <h2>Journey</h2>
+        <p>Education and experience focused on AI, machine learning, and deployable software systems.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">May 2026<br>to Jul 2026</div>
+          <div>
+            <h3>AI Trainee</h3>
+            <div class="org">Eduexpose Pvt. Ltd. | Online</div>
+            <ul>
+              <li>Working on live AI projects under industry expert guidance.</li>
+              <li>Developing skills in machine learning, generative AI, and model deployment.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">Aug 2024<br>to 2028</div>
+          <div>
+            <h3>B.Tech - Artificial Intelligence &amp; Machine Learning</h3>
+            <div class="org">Aditya University | Current CGPA: 7.49</div>
+            <p>Semester scores: Sem 1 - 8.35, Sem 2 - 7.95, Sem 3 - 6.95, Sem 4 - 6.70.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">Jun 2022<br>to Jun 2024</div>
+          <div>
+            <h3>Intermediate (+2)</h3>
+            <div class="org">Narayana Junior College | Anantapur | 75.1%</div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2021-2022</div>
+          <div>
+            <h3>Secondary School</h3>
+            <div class="org">Montessori School | Anantapur | 66.6%</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Certifications</h2>
+        <p>A compact view of credentials across AI, cloud, systems, databases, and cybersecurity.</p>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert"><strong>Microsoft</strong> Power Platform Fundamentals, Office Specialist.</div>
+        <div class="cert"><strong>Google Cloud</strong> Generative AI, LLMs, Responsible AI, Image Generation, Prompt Engineering.</div>
+        <div class="cert"><strong>Red Hat</strong> System Administration I &amp; II, RHCSA in progress.</div>
+        <div class="cert"><strong>IBM &amp; Anthropic</strong> Getting Started with AI, Elements of AI, SkillJar certificates.</div>
+        <div class="cert"><strong>MongoDB</strong> CRUD Operations and database fundamentals.</div>
+        <div class="cert"><strong>Cisco</strong> Cybersecurity and Ethical Hacker foundations.</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <h2>Let's build something <span>remarkable.</span></h2>
+        <p>Open to internships, collaborations, and AI/ML opportunities. Based in Anantapur and available remotely.</p>
+      </div>
+      <div class="contact-list">
+        <a class="contact-row" href="mailto:charankumarreddy149@gmail.com">
+          <span>Email</span>
+          <span>charankumarreddy149@gmail.com</span>
+        </a>
+        <a class="contact-row" href="tel:+919440917281">
+          <span>Phone</span>
+          <span>+91 94409 17281</span>
+        </a>
+        <a class="contact-row" href="https://www.linkedin.com/in/charan-kumar-reddy-kondavaripalli-a824a0336/" target="_blank" rel="noopener">
+          <span>LinkedIn</span>
+          <span>charan-kumar-reddy-kondavaripalli &nearr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="site-shell footer-inner">
+      <span>Charan Kumar Reddy Kondavaripalli</span>
+      <span>Anantapur, India | Portfolio updated 2026</span>
+    </div>
+  </footer>
+</body>
+</html>
