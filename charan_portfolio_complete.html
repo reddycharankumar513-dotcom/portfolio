@@ -328,6 +328,9 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
   background: var(--dark3);
   padding: 40px;
   position: relative; overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 .about-edu::before {
   content: ''; position: absolute; top: 0; left: 0;
@@ -335,19 +338,19 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
 }
 .edu-tag {
   font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
-  color: var(--accent); margin-bottom: 20px;
+  color: var(--accent); margin-bottom: 5px;
 }
 .edu-deg {
   font-family: 'Cinzel', serif; font-size: 20px; font-weight: 700;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
-.edu-uni { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.edu-uni { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
 .edu-year {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 13px; letter-spacing: 3px; color: var(--accent);
 }
 .edu-courses {
-  margin-top: 20px; padding-top: 20px;
+  margin-top: 10px; padding-top: 15px;
   border-top: 1px solid rgba(244,238,236,0.06);
 }
 .edu-courses .lbl {
@@ -359,6 +362,49 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
   font-size: 10px; letter-spacing: 1px;
   border: 1px solid rgba(244,238,236,0.1);
   padding: 4px 10px; color: rgba(244,238,236,0.45);
+}
+
+/* ─── LEADERSHIP & ACTIVITIES ──────────────────────── */
+.leadership-sec {
+  background: var(--dark3);
+  padding: 110px 60px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+}
+.leadership-title .sec-title {
+  margin-bottom: 24px;
+}
+.leadership-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.lead-item {
+  position: relative;
+  padding-left: 20px;
+  border-left: 1px solid rgba(255, 58, 47, 0.3);
+}
+.lead-item::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+.lead-role {
+  font-size: 16px;
+  font-weight: 750;
+  color: var(--white);
+  margin-bottom: 5px;
+}
+.lead-desc {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
 }
 
 /* ─── PROJECTS ──────────────────────── */
@@ -379,7 +425,7 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
   background: var(--dark3);
   position: relative; overflow: hidden;
   transition: transform .4s, box-shadow .4s;
-  cursor: none;
+  cursor: pointer;
   min-height: 420px;
   display: flex; flex-direction: column;
 }
@@ -391,7 +437,9 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
 .proj-card:nth-child(2) { grid-column: 8 / 13; }
 .proj-card:nth-child(3) { grid-column: 1 / 6; }
 .proj-card:nth-child(4) { grid-column: 6 / 13; }
-.proj-card:nth-child(5) { grid-column: 1 / 13; }
+.proj-card:nth-child(5) { grid-column: 1 / 7; }
+.proj-card:nth-child(6) { grid-column: 7 / 13; }
+
 .proj-card::before {
   content: ''; position: absolute; top: 0; left: 0;
   width: 0; height: 2px; background: var(--accent);
@@ -442,96 +490,13 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
   font-size: 10px; letter-spacing: 3px; color: rgba(244,238,236,0.25);
   text-transform: uppercase;
 }
-.proj-arrow {
-  width: 32px; height: 32px; border: 1px solid rgba(244,238,236,0.1);
-  border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  color: rgba(244,238,236,0.3); font-size: 13px;
-  transition: all .3s; text-decoration: none;
-}
 .proj-arrow-btn {
   width: 32px; height: 32px; border: 1px solid rgba(244,238,236,0.1);
   border-radius: 50%; display: flex; align-items: center; justify-content: center;
   color: rgba(244,238,236,0.3); font-size: 13px;
-  transition: all .3s; background: none; cursor: none;
+  transition: all .3s; background: none; cursor: pointer;
 }
-.proj-card:hover .proj-arrow,
 .proj-card:hover .proj-arrow-btn { border-color: var(--accent); color: var(--accent); }
-
-/* ─── MODAL ─────────────────────────── */
-.modal-overlay {
-  position: fixed; inset: 0; z-index: 1000;
-  background: rgba(8,5,7,0.9); backdrop-filter: blur(16px);
-  display: flex; align-items: center; justify-content: center;
-  opacity: 0; pointer-events: none;
-  transition: opacity .4s ease; padding: 20px;
-}
-.modal-overlay.active { opacity: 1; pointer-events: all; }
-.modal-box {
-  background: var(--dark3); border: 1px solid rgba(244,238,236,0.07);
-  width: 100%; max-width: 840px; max-height: 90vh;
-  overflow-y: auto; position: relative;
-  transform: translateY(30px) scale(0.97);
-  transition: transform .45s cubic-bezier(0.34,1.56,0.64,1);
-  scrollbar-width: thin; scrollbar-color: var(--accent) transparent;
-}
-.modal-overlay.active .modal-box { transform: translateY(0) scale(1); }
-.modal-box::-webkit-scrollbar { width: 3px; }
-.modal-box::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
-.modal-box::before {
-  content: ''; display: block; height: 2px;
-  background: linear-gradient(to right, var(--accent), rgba(192,57,43,0.3), transparent);
-}
-.modal-close {
-  position: sticky; top: 16px; float: right;
-  margin: 16px 20px 0 0;
-  background: rgba(244,238,236,0.06); border: 1px solid rgba(244,238,236,0.1);
-  color: var(--muted); width: 36px; height: 36px; border-radius: 50%;
-  font-size: 13px; cursor: none; z-index: 10;
-  transition: all .3s; display: flex; align-items: center; justify-content: center;
-}
-.modal-close:hover { background: var(--accent); color: var(--white); border-color: var(--accent); }
-.modal-header { padding: 28px 40px 0; display: flex; align-items: center; gap: 16px; clear: both; }
-.modal-num { font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: 3px; color: rgba(244,238,236,0.2); }
-.modal-category {
-  font-size: 9px; letter-spacing: 3px; text-transform: uppercase;
-  color: var(--accent); background: rgba(255,58,47,0.08);
-  border: 1px solid rgba(255,58,47,0.25); padding: 3px 12px;
-}
-.modal-title {
-  font-family: 'Cinzel', serif; font-size: clamp(20px,3vw,28px);
-  font-weight: 700; line-height: 1.25; padding: 14px 40px 0;
-}
-.modal-about-block { margin: 20px 40px 0; padding: 20px 24px; background: rgba(255,58,47,0.04); border-left: 2px solid rgba(255,58,47,0.5); }
-.modal-about-block p { font-size: 13px; line-height: 1.95; color: rgba(244,238,236,0.6); }
-.modal-about-block p + p { margin-top: 12px; }
-.modal-preview { margin: 24px 40px 0; }
-.preview-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: rgba(244,238,236,0.25); margin-bottom: 10px; }
-.preview-screen { background: #0d0a0c; border: 1px solid rgba(244,238,236,0.07); border-radius: 8px; overflow: hidden; }
-.preview-dots { padding: 10px 14px; background: rgba(244,238,236,0.03); border-bottom: 1px solid rgba(244,238,236,0.05); display: flex; gap: 6px; align-items: center; }
-.preview-dots span { width: 8px; height: 8px; border-radius: 50%; }
-.preview-dots span:nth-child(1) { background: #ff5f57; }
-.preview-dots span:nth-child(2) { background: #febc2e; }
-.preview-dots span:nth-child(3) { background: #28c840; }
-.preview-dots .p-title { font-size: 10px; color: rgba(244,238,236,0.2); letter-spacing: 2px; margin-left: 8px; }
-.preview-content { padding: 20px 24px; min-height: 160px; font-family: 'Courier New', monospace; font-size: 12px; line-height: 1.85; color: rgba(244,238,236,0.45); }
-.modal-divider { height: 1px; background: rgba(244,238,236,0.05); margin: 24px 40px 0; }
-.modal-section-title { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); padding: 20px 40px 12px; }
-.modal-points { list-style: none; padding: 0 40px; display: flex; flex-direction: column; gap: 10px; }
-.modal-points li { font-size: 13px; color: var(--muted); line-height: 1.75; padding-left: 22px; position: relative; }
-.modal-points li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 10px; top: 3px; }
-.modal-stack { padding: 0 40px; display: flex; flex-wrap: wrap; gap: 8px; }
-.modal-stack .stack-tag { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; border: 1px solid rgba(255,58,47,0.3); color: rgba(255,58,47,0.7); padding: 5px 14px; }
-.modal-actions { padding: 24px 40px 36px; display: flex; gap: 14px; flex-wrap: wrap; }
-.modal-btn {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
-  text-decoration: none; padding: 12px 28px;
-  transition: all .3s; border: none; font-family: 'DM Sans', sans-serif; cursor: none;
-}
-.modal-btn.primary { background: var(--accent); color: var(--white); }
-.modal-btn.primary:hover { background: var(--red); transform: translateY(-2px); }
-.modal-btn.secondary { border: 1px solid rgba(244,238,236,0.15); color: var(--muted); background: transparent; }
-.modal-btn.secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
 /* ─── SKILLS ─────────────────────────── */
 .skills-sec {
@@ -550,7 +515,7 @@ nav.scrolled { background: rgba(8,5,7,0.97); }
 .skills-group-title {
   font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
   color: var(--accent); margin-bottom: 18px;
-  padding-bottom: 10px; border-bottom: 1px solid rgba(255,58,47,0.2);
+  padding-bottom: 10px; border-bottom: 1px solid rgba(255, 58, 47, 0.2);
 }
 .skill-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .skill-list li {
@@ -732,11 +697,8 @@ footer {
   .rs-div { display: none; }
   footer { flex-direction: column; gap: 20px; text-align: center; }
   .skills-cols { grid-template-columns: 1fr; }
-  .about, .certs, .contact, .skills-sec { padding: 80px 28px; }
-  .modal-header, .modal-title, .modal-about-block,
-  .modal-preview, .modal-divider, .modal-section-title,
-  .modal-points, .modal-stack, .modal-actions { padding-left: 20px; padding-right: 20px; }
-  .modal-about-block { margin: 16px 20px 0; }
+  .about, .certs, .contact, .skills-sec, .leadership-sec { padding: 80px 28px; }
+  .leadership-sec { grid-template-columns: 1fr; gap: 50px; }
 }
 </style>
 </head>
@@ -788,7 +750,8 @@ footer {
     </p>
     <div class="hero-btns">
       <a href="#projects" class="btn-red">View Projects</a>
-      <a href="#contact" class="btn-ghost-link">Get in Touch <span class="arr">&rarr;</span></a>
+      <a href="Charan_Kumar_Reddy_Resume.pdf" target="_blank" class="btn-ghost-link">View Resume</a>
+      <a href="Charan_Kumar_Reddy_Resume.pdf" download class="btn-ghost-link">Download Resume</a>
     </div>
   </div>
 
@@ -888,6 +851,28 @@ footer {
   </div>
 </section>
 
+<!-- ══════════════ LEADERSHIP & ACTIVITIES ══════════════ -->
+<section class="leadership-sec reveal">
+  <div class="leadership-title">
+    <div class="sec-eyebrow">Activities</div>
+    <h2 class="sec-title">Leadership &amp;<br>Activities</h2>
+  </div>
+  <div class="leadership-content stagger">
+    <div class="lead-item">
+      <div class="lead-role">Team Leader &mdash; Academic Projects</div>
+      <div class="lead-desc">Led student groups in building the Online Quiz Application, Online Bus Booking System, and Student Academic Performance Tracker mini-projects at Aditya University. Managed task division, integration, and development.</div>
+    </div>
+    <div class="lead-item">
+      <div class="lead-role">NSS Coordinator</div>
+      <div class="lead-desc">Coordinated National Service Scheme campaigns, community reach programs, and social awareness campaigns. Actively participated in hackathons, competitive coding tournaments, and AI/software project-based learning.</div>
+    </div>
+    <div class="lead-item">
+      <div class="lead-role">Continuous Builder</div>
+      <div class="lead-desc">Regularly designing, deploying, and building experimental projects leveraging cloud infrastructures (AWS/Google Cloud), Unix/Linux administration tools, and modern prompt-engineering paradigms.</div>
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════ PROJECTS ══════════════ -->
 <section class="projects" id="projects">
   <div class="projects-header reveal">
@@ -895,12 +880,12 @@ footer {
       <div class="sec-eyebrow">Work</div>
       <h2 class="sec-title">Featured<br>Projects</h2>
     </div>
-    <p class="projects-sub">Real products. Real tech. Real impact.</p>
+    <p class="projects-sub">Real products. Real tech. Real impact. Click card to open GitHub.</p>
   </div>
 
   <div class="projects-grid stagger">
     <!-- CRAG -->
-    <div class="proj-card" onclick="openModal('crag')">
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/DocuTrust', '_blank')">
       <div class="proj-body">
         <div class="proj-num">01 &mdash; AI / Enterprise</div>
         <div class="proj-name">CRAG &ndash; Advanced Enterprise RAG Platform</div>
@@ -924,46 +909,71 @@ footer {
       </div>
     </div>
 
-    <!-- Smart Classroom -->
-    <div class="proj-card" onclick="openModal('classroom')">
+    <!-- Thunder Thursday -->
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/Thunder-Thursday', '_blank')">
       <div class="proj-body">
-        <div class="proj-num">02 &mdash; AI / Computer Vision</div>
-        <div class="proj-name">Smart Classroom Attendance System</div>
-        <p class="proj-desc">An AI-powered attendance system using face recognition to automate classroom attendance tracking with real-time detection.</p>
+        <div class="proj-num">02 &mdash; Mobile / Full Stack</div>
+        <div class="proj-name">Thunder Thursday Cultural Event Platform</div>
+        <p class="proj-desc">Mobile application built to manage cultural festivals, enabling live performance voting, registration, OTP login, and real-time coordinator controls.</p>
         <ul class="proj-points">
-          <li>Face detection &amp; recognition using OpenCV &amp; deep learning</li>
-          <li>Real-time attendance logging with timestamp tracking</li>
-          <li>Admin dashboard for attendance analytics</li>
+          <li>Live voting engine with real-time leaderboard broadcast</li>
+          <li>Seamless OTP-based student verification and authentication</li>
+          <li>Admin panel to schedule, monitor, and regulate cultural events</li>
         </ul>
         <div class="proj-stack">
-          <span class="stack-tag">Python</span>
-          <span class="stack-tag">OpenCV</span>
-          <span class="stack-tag">TensorFlow</span>
-          <span class="stack-tag">Flask</span>
+          <span class="stack-tag">Flutter</span>
+          <span class="stack-tag">Node.js</span>
+          <span class="stack-tag">Express</span>
+          <span class="stack-tag">PostgreSQL</span>
+          <span class="stack-tag">Firebase</span>
         </div>
       </div>
       <div class="proj-footer">
-        <span class="proj-year">2025</span>
+        <span class="proj-year">2026</span>
         <button class="proj-arrow-btn">&#8599;</button>
       </div>
     </div>
 
-    <!-- Hospital Management -->
-    <div class="proj-card" onclick="openModal('hospital')">
+    <!-- Online Quiz App -->
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/Online-quiz-application-system', '_blank')">
       <div class="proj-body">
-        <div class="proj-num">03 &mdash; Full Stack</div>
-        <div class="proj-name">Hospital Management System</div>
-        <p class="proj-desc">A comprehensive hospital management platform for managing patients, doctors, appointments, and medical records with role-based access control.</p>
+        <div class="proj-num">03 &mdash; Full Stack / AI</div>
+        <div class="proj-name">Online Quiz App &ndash; MERN Stack</div>
+        <p class="proj-desc">A full-stack examination and quiz environment featuring automated Gemini-driven scoring, adaptive difficulty evaluation, and role-based access.</p>
         <ul class="proj-points">
-          <li>Patient registration &amp; appointment scheduling system</li>
-          <li>Doctor management with specialization-based filtering</li>
-          <li>Medical records &amp; prescription tracking</li>
+          <li>Intelligent candidate eligibility evaluation scoring using Gemini AI</li>
+          <li>Secure authentication and JWT role-based administrator controls</li>
+          <li>Scalable MongoDB Atlas document structures for quiz tracking</li>
         </ul>
         <div class="proj-stack">
-          <span class="stack-tag">Java</span>
-          <span class="stack-tag">Spring Boot</span>
+          <span class="stack-tag">React 18</span>
+          <span class="stack-tag">TypeScript</span>
+          <span class="stack-tag">MongoDB Atlas</span>
+          <span class="stack-tag">Gemini AI</span>
+          <span class="stack-tag">JWT</span>
+        </div>
+      </div>
+      <div class="proj-footer">
+        <span class="proj-year">2026</span>
+        <button class="proj-arrow-btn">&#8599;</button>
+      </div>
+    </div>
+
+    <!-- Bus Booking System -->
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/Online_bus_booking_system', '_blank')">
+      <div class="proj-body">
+        <div class="proj-num">04 &mdash; Desktop App</div>
+        <div class="proj-name">Bus Booking System &ndash; Java Desktop</div>
+        <p class="proj-desc">Desktop booking interface supporting search filters, visual seat allocation maps, scheduling workflows, and transactional database connectivity.</p>
+        <ul class="proj-points">
+          <li>Custom swing desktop view layouts for interactive seat selectors</li>
+          <li>Reliable JDBC connector setups supporting database transaction rollbacks</li>
+          <li>Relational database storage schemas in MySQL for structured booking logs</li>
+        </ul>
+        <div class="proj-stack">
+          <span class="stack-tag">Java Swing</span>
           <span class="stack-tag">MySQL</span>
-          <span class="stack-tag">HTML/CSS</span>
+          <span class="stack-tag">JDBC</span>
         </div>
       </div>
       <div class="proj-footer">
@@ -972,45 +982,47 @@ footer {
       </div>
     </div>
 
-    <!-- Library Management -->
-    <div class="proj-card" onclick="openModal('library')">
+    <!-- Student Performance Tracker -->
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/Student_Performancetracking_and_analysis_system', '_blank')">
       <div class="proj-body">
-        <div class="proj-num">04 &mdash; Web Application</div>
-        <div class="proj-name">Library Management System</div>
-        <p class="proj-desc">A full-featured library management system with book cataloging, member management, and automated fine calculation for overdue returns.</p>
+        <div class="proj-num">05 &mdash; Data Mining</div>
+        <div class="proj-name">Student Performance Tracker &ndash; Data Mining</div>
+        <p class="proj-desc">Academic data mining application that uses data cleaning, KNN imputation, and WEKA models to benchmark student success predictors.</p>
         <ul class="proj-points">
-          <li>Book catalog with search, filter &amp; availability tracking</li>
-          <li>Member registration &amp; borrowing history management</li>
-          <li>Automated fine calculation &amp; notification system</li>
+          <li>Cleaned and imputed missing dataset rows using K-Nearest Neighbors</li>
+          <li>Analyzed 708 academic records using WEKA classification techniques</li>
+          <li>Benchmarked model accuracy rates with detailed graph visualizations</li>
         </ul>
         <div class="proj-stack">
           <span class="stack-tag">Python</span>
-          <span class="stack-tag">Django</span>
-          <span class="stack-tag">SQLite</span>
-          <span class="stack-tag">Bootstrap</span>
+          <span class="stack-tag">Google Colab</span>
+          <span class="stack-tag">WEKA</span>
+          <span class="stack-tag">KNN</span>
+          <span class="stack-tag">Data Mining</span>
         </div>
       </div>
       <div class="proj-footer">
-        <span class="proj-year">2024</span>
+        <span class="proj-year">2025</span>
         <button class="proj-arrow-btn">&#8599;</button>
       </div>
     </div>
 
-    <!-- Portfolio -->
-    <div class="proj-card" onclick="openModal('portfolio')">
+    <!-- AI Medical Chatboard -->
+    <div class="proj-card" onclick="window.open('https://github.com/reddycharankumar513-dotcom/AI-MEDICAL-CHATBOARD', '_blank')">
       <div class="proj-body">
-        <div class="proj-num">05 &mdash; Web / Design</div>
-        <div class="proj-name">Personal Portfolio Website</div>
-        <p class="proj-desc">A stunning dark-themed portfolio website with cinematic design, custom cursor, scroll animations, and project showcase modals.</p>
+        <div class="proj-num">06 &mdash; AI / Medical NLP</div>
+        <div class="proj-name">AI Medical Chatboard</div>
+        <p class="proj-desc">A healthcare conversational assistant built to process medical queries, suggest generic diagnoses, and guide symptom evaluation securely.</p>
         <ul class="proj-points">
-          <li>Custom animated cursor with blend-mode effects</li>
-          <li>Scroll-reveal animations &amp; staggered content loading</li>
-          <li>Responsive design with mobile hamburger menu</li>
+          <li>Symptom assessment chatbot interface using medical NLP libraries</li>
+          <li>Ensured secure and structured medical prompt isolation policies</li>
+          <li>Connected medical resource knowledge bases for information queries</li>
         </ul>
         <div class="proj-stack">
-          <span class="stack-tag">HTML5</span>
-          <span class="stack-tag">CSS3</span>
-          <span class="stack-tag">JavaScript</span>
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">Streamlit</span>
+          <span class="stack-tag">Gemini API</span>
+          <span class="stack-tag">Medical NLP</span>
         </div>
       </div>
       <div class="proj-footer">
@@ -1020,36 +1032,6 @@ footer {
     </div>
   </div>
 </section>
-
-<!-- PROJECT MODAL -->
-<div id="proj-modal" class="modal-overlay" onclick="closeModal(event)">
-  <div class="modal-box">
-    <button class="modal-close" onclick="closeModalBtn()">&#10005;</button>
-    <div class="modal-header">
-      <span class="modal-num" id="m-num"></span>
-      <span class="modal-category" id="m-cat"></span>
-    </div>
-    <h2 class="modal-title" id="m-title"></h2>
-    <div class="modal-about-block" id="m-about"></div>
-    <div class="modal-preview">
-      <div class="preview-label">Project Showcase</div>
-      <div class="preview-screen">
-        <div class="preview-dots">
-          <span></span><span></span><span></span>
-          <span class="p-title" id="m-preview-title"></span>
-        </div>
-        <div class="preview-content" id="m-preview"></div>
-      </div>
-    </div>
-    <div class="modal-divider"></div>
-    <div class="modal-section-title">Key Features</div>
-    <ul class="modal-points" id="m-points"></ul>
-    <div class="modal-divider" style="margin-top:20px;"></div>
-    <div class="modal-section-title">Tech Stack</div>
-    <div class="modal-stack" id="m-stack"></div>
-    <div class="modal-actions" id="m-actions"></div>
-  </div>
-</div>
 
 <!-- ══════════════ RED STRIP ══════════════ -->
 <div class="red-strip reveal">
@@ -1139,39 +1121,59 @@ footer {
 <section class="certs" id="certs">
   <div class="reveal">
     <div class="sec-eyebrow">Credentials</div>
-    <h2 class="sec-title">Certifications</h2>
+    <h2 class="sec-title">Certifications &amp; Licenses</h2>
   </div>
   <div class="certs-grid stagger">
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
-      <div class="cert-org">Cisco NETACAD</div>
-      <div class="cert-name">Python Essentials</div>
+      <div class="cert-icon"><i class="fa-brands fa-microsoft"></i></div>
+      <div class="cert-org">Microsoft</div>
+      <div class="cert-name">Power Platform Fundamentals; Microsoft Office Specialist</div>
     </div>
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
-      <div class="cert-org">Coursera</div>
-      <div class="cert-name">Machine Learning Specialization</div>
+      <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+      <div class="cert-org">Google Cloud</div>
+      <div class="cert-name">Introduction to Generative AI, LLMs, Responsible AI, Image Gen &amp; Prompt Engineering</div>
     </div>
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
-      <div class="cert-org">Cisco NETACAD</div>
-      <div class="cert-name">Programming in C &amp; C++</div>
+      <div class="cert-icon"><i class="fa-brands fa-redhat"></i></div>
+      <div class="cert-org">Red Hat</div>
+      <div class="cert-name">System Administration I &amp; II (RH124/RH134), RHCSA (In Progress)</div>
     </div>
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
-      <div class="cert-org">Coursera</div>
-      <div class="cert-name">Database Management Systems</div>
+      <div class="cert-icon"><i class="fa-solid fa-server"></i></div>
+      <div class="cert-org">IBM SkillBuild</div>
+      <div class="cert-name">Getting Started with AI, Elements of AI, Anthropic SkillJar Certificates</div>
     </div>
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-solid fa-microchip"></i></div>
-      <div class="cert-org">Coursera</div>
-      <div class="cert-name">AI &amp; Deep Learning</div>
+      <div class="cert-icon"><i class="fa-solid fa-leaf"></i></div>
+      <div class="cert-org">MongoDB Skills</div>
+      <div class="cert-name">CRUD Operations</div>
     </div>
     <div class="cert-card">
-      <div class="cert-icon"><i class="fa-brands fa-js"></i></div>
-      <div class="cert-org">Coursera</div>
-      <div class="cert-name">HTML, CSS &amp; JavaScript</div>
+      <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="cert-org">Cisco</div>
+      <div class="cert-name">Introduction to Cybersecurity, Ethical Hacker</div>
     </div>
+  </div>
+</section>
+
+<!-- ══════════════ CODING PROFILES ══════════════ -->
+<section class="contact" style="background:var(--dark2); padding-top:60px; padding-bottom:60px;">
+  <div class="sec-eyebrow reveal">Competitive Coding</div>
+  <h2 class="sec-title reveal">Coding Profiles</h2>
+  <div class="contact-links stagger" style="margin-top:40px; margin-bottom: 20px;">
+    <a class="c-link" href="https://leetcode.com/u/charan2026" target="_blank">
+      <span class="icon"><i class="fa-solid fa-code"></i></span> LeetCode
+    </a>
+    <a class="c-link" href="https://hackerrank.com/profile/24b11ai195" target="_blank">
+      <span class="icon"><i class="fa-solid fa-terminal"></i></span> HackerRank
+    </a>
+    <a class="c-link" href="https://codechef.com/users/charan70" target="_blank">
+      <span class="icon"><i class="fa-solid fa-mug-hot"></i></span> CodeChef
+    </a>
+    <a class="c-link" href="https://geeksforgeeks.org/profile/24b11az6df" target="_blank">
+      <span class="icon"><i class="fa-solid fa-code-compare"></i></span> GeeksForGeeks
+    </a>
   </div>
 </section>
 
@@ -1270,155 +1272,6 @@ window.addEventListener('scroll', () => {
     a.style.color = a.getAttribute('href') === '#'+current ? 'var(--accent)' : '';
   });
 });
-
-/* ── Project Modal Data ── */
-const PROJECTS = {
-  crag: {
-    num: '01', cat: 'AI / Enterprise',
-    title: 'CRAG – Advanced Enterprise RAG Platform',
-    about: [
-      'CRAG (Corrective Retrieval-Augmented Generation) is an enterprise-grade platform designed for intelligent document processing, semantic search, and AI-powered knowledge management.',
-      'Built with a modern RAG architecture, it enables organizations to ingest documents, create semantic embeddings, and provide accurate, context-aware answers powered by large language models. The platform features document trust verification, ensuring reliable and hallucination-free responses.'
-    ],
-    previewTitle: 'CRAG — DocuTrust Platform',
-    preview: `<span style="color:#ff3a2f">// CRAG — Enterprise RAG Platform</span>
-<br><br><span style="color:#febc2e">🧠 DocuTrust</span> &nbsp;<span style="color:#28c840">ONLINE</span>
-<br><span style="color:rgba(244,238,236,.3)">Documents indexed: <span style="color:#f4eeec">2,847</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Embeddings: <span style="color:#f4eeec">156K vectors</span></span>
-<br><br><span style="color:#888">POST</span> /api/query &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#28c840">200 OK</span>
-<br><span style="color:#888">GET</span>  /api/docs &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#28c840">● INDEXED</span>
-<br><br><span style="color:rgba(244,238,236,.3)">LLM: <span style="color:#28c840">ready ✓</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Trust score: <span style="color:#28c840">98.7%</span></span>`,
-    features: [
-      'Advanced RAG pipeline with document ingestion, semantic chunking, and vector embedding generation',
-      'Context-aware AI responses powered by LLMs with corrective retrieval mechanisms',
-      'Document trust and verification system — ensures factual accuracy and reduces hallucinations',
-      'Semantic search across enterprise document repositories with relevance ranking',
-      'Modern React frontend with real-time query interface and response streaming',
-      'RESTful API backend with scalable architecture for enterprise deployment'
-    ],
-    stack: ['Python','LangChain','React','Vector DB','LLM','REST API'],
-    github: 'https://github.com/reddycharankumar513-dotcom/DocuTrust'
-  },
-  classroom: {
-    num: '02', cat: 'AI / Computer Vision',
-    title: 'Smart Classroom Attendance System',
-    about: [
-      'An intelligent attendance management system that uses computer vision and face recognition to automate classroom attendance tracking.',
-      'The system captures live video feed, detects and recognizes student faces in real-time, and automatically logs attendance with timestamps. It eliminates manual roll calls and provides comprehensive analytics for educators.'
-    ],
-    previewTitle: 'Smart Attendance — Live Feed',
-    preview: `<span style="color:#ff3a2f">// Smart Attendance System</span>
-<br><br><span style="color:#febc2e">📷 Camera Feed</span> &nbsp;<span style="color:#28c840">LIVE</span>
-<br><span style="color:rgba(244,238,236,.3)">Students detected: <span style="color:#f4eeec">32</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Recognized: <span style="color:#28c840">31/32</span></span>
-<br><br><span style="color:#888">POST</span> /api/attendance &nbsp;<span style="color:#28c840">LOGGED</span>
-<br><span style="color:rgba(244,238,236,.3)">Accuracy: <span style="color:#28c840">97.2%</span></span>`,
-    features: [
-      'Real-time face detection using OpenCV Haar cascades and deep learning models',
-      'Face recognition with trained encodings for automated student identification',
-      'Automatic attendance logging with timestamp and date tracking',
-      'Admin dashboard with attendance analytics, reports, and export functionality',
-      'Flask web interface for easy access and management'
-    ],
-    stack: ['Python','OpenCV','TensorFlow','Flask','SQLite'],
-    github: 'https://github.com/reddycharankumar513-dotcom'
-  },
-  hospital: {
-    num: '03', cat: 'Full Stack / Java',
-    title: 'Hospital Management System',
-    about: [
-      'A comprehensive hospital management platform that digitizes healthcare operations — from patient registration and appointment scheduling to doctor management and medical records.',
-      'Built with Java Spring Boot and a relational database, the system supports role-based access for administrators, doctors, and reception staff, ensuring secure and efficient hospital workflow management.'
-    ],
-    previewTitle: 'HMS — Admin Panel',
-    preview: `<span style="color:#ff3a2f">// Hospital Management System</span>
-<br><br><span style="color:#febc2e">🏥 HMS v2.0</span> &nbsp;<span style="color:#28c840">RUNNING</span>
-<br><span style="color:rgba(244,238,236,.3)">Patients: <span style="color:#f4eeec">1,247</span> &nbsp;| Doctors: <span style="color:#f4eeec">48</span></span>
-<br><br><span style="color:#888">GET</span> /api/appointments &nbsp;<span style="color:#28c840">200 OK</span>
-<br><span style="color:rgba(244,238,236,.3)">Today's appointments: <span style="color:#f4eeec">23</span></span>
-<br><span style="color:rgba(244,238,236,.3)">RBAC: <span style="color:#28c840">enabled ✓</span></span>`,
-    features: [
-      'Patient registration with medical history and contact management',
-      'Appointment scheduling with doctor availability and specialization filtering',
-      'Medical records and prescription tracking with secure access',
-      'Role-based access control for admin, doctors, and staff',
-      'Dashboard with hospital statistics and real-time data visualization'
-    ],
-    stack: ['Java','Spring Boot','MySQL','HTML/CSS','JavaScript'],
-    github: 'https://github.com/reddycharankumar513-dotcom'
-  },
-  library: {
-    num: '04', cat: 'Web Application',
-    title: 'Library Management System',
-    about: [
-      'A full-featured library management system built with Django that handles book cataloging, member management, and automated borrowing workflows.',
-      'The system tracks book availability in real-time, manages member borrowing history, and automatically calculates fines for overdue returns. It provides a clean admin interface for librarians and a user-friendly search for members.'
-    ],
-    previewTitle: 'Library — Catalog',
-    preview: `<span style="color:#ff3a2f">// Library Management System</span>
-<br><br><span style="color:#febc2e">📚 LibraryOS</span> &nbsp;<span style="color:#28c840">ONLINE</span>
-<br><span style="color:rgba(244,238,236,.3)">Books: <span style="color:#f4eeec">5,420</span> &nbsp;| Members: <span style="color:#f4eeec">312</span></span>
-<br><br><span style="color:#888">GET</span> /books/search?q=ML &nbsp;<span style="color:#28c840">→ 14 results</span>
-<br><span style="color:rgba(244,238,236,.3)">Active borrows: <span style="color:#f4eeec">89</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Overdue: <span style="color:#febc2e">3</span></span>`,
-    features: [
-      'Book catalog with advanced search, filtering by genre/author/availability',
-      'Member registration and borrowing history management',
-      'Automated fine calculation for overdue book returns',
-      'Book reservation and waitlist system',
-      'Admin dashboard with library statistics and reports'
-    ],
-    stack: ['Python','Django','SQLite','Bootstrap','JavaScript'],
-    github: 'https://github.com/reddycharankumar513-dotcom'
-  },
-  portfolio: {
-    num: '05', cat: 'Web / Design',
-    title: 'Personal Portfolio Website',
-    about: [
-      'A stunning dark-themed portfolio website built with pure HTML, CSS, and JavaScript — featuring cinematic editorial design, custom animated cursor, scroll-reveal animations, and interactive project modals.',
-      'Inspired by premium design aesthetics, the portfolio showcases projects, skills, and certifications in an immersive, responsive experience that works flawlessly across all devices.'
-    ],
-    previewTitle: 'Portfolio — Live',
-    preview: `<span style="color:#ff3a2f">// Portfolio Website</span>
-<br><br><span style="color:#f4eeec">CHARAN</span> <span style="color:rgba(244,238,236,.3)">v3.0</span>
-<br><span style="color:rgba(244,238,236,.3)">Design: <span style="color:#f4eeec">Cinematic Dark</span></span>
-<br><br><span style="color:rgba(244,238,236,.3)">Custom cursor: <span style="color:#28c840">active ✓</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Scroll animations: <span style="color:#28c840">enabled ✓</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Responsive: <span style="color:#28c840">yes ✓</span></span>
-<br><span style="color:rgba(244,238,236,.3)">Lighthouse: <span style="color:#28c840">98/100</span></span>`,
-    features: [
-      'Custom animated dot + ring cursor with CSS mix-blend-mode effects',
-      'Scroll-reveal animations using IntersectionObserver API',
-      'Staggered content loading with CSS transition delays',
-      'Project modal system with dynamic content rendering',
-      'Fully responsive design with mobile hamburger navigation',
-      'Marquee ticker, ghost text, and parallax visual effects'
-    ],
-    stack: ['HTML5','CSS3','JavaScript','Google Fonts','Font Awesome'],
-    github: 'https://github.com/reddycharankumar513-dotcom'
-  }
-};
-
-function openModal(id) {
-  const p = PROJECTS[id]; if(!p) return;
-  document.getElementById('m-num').textContent = p.num;
-  document.getElementById('m-cat').textContent = p.cat;
-  document.getElementById('m-title').textContent = p.title;
-  document.getElementById('m-about').innerHTML = p.about.map(t => '<p>'+t+'</p>').join('');
-  document.getElementById('m-preview-title').textContent = p.previewTitle;
-  document.getElementById('m-preview').innerHTML = p.preview;
-  document.getElementById('m-points').innerHTML = p.features.map(f => '<li>'+f+'</li>').join('');
-  document.getElementById('m-stack').innerHTML = p.stack.map(t => '<span class="stack-tag">'+t+'</span>').join('');
-  document.getElementById('m-actions').innerHTML =
-    '<a href="'+p.github+'" target="_blank" class="modal-btn primary"><i class="fa-brands fa-github"></i> View on GitHub</a>'+
-    '<button onclick="closeModalBtn()" class="modal-btn secondary">✕ Close</button>';
-  document.getElementById('proj-modal').classList.add('active');
-  document.body.style.overflow = 'hidden';
-}
-function closeModal(e) { if(e.target === document.getElementById('proj-modal')) closeModalBtn(); }
-function closeModalBtn() { document.getElementById('proj-modal').classList.remove('active'); document.body.style.overflow = ''; }
-document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModalBtn(); });
 </script>
 </body>
 </html>
