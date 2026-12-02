@@ -1,0 +1,305 @@
+{
+  "generatedAt": "2026-12-02T16:02:29.142Z",
+  "sourceDirectory": "portfolio-main/",
+  "inventoryCount": 39,
+  "inventory": [
+    {
+      "name": ".gitignore",
+      "ext": "(none)",
+      "bytes": 14,
+      "hash": "6fe16e5e5dad"
+    },
+    {
+      "name": "81ff5e6a-d198-4f4d-b651-6603a79a177a.png",
+      "ext": ".png",
+      "bytes": 1972021,
+      "hash": "9e4b389e2b6d"
+    },
+    {
+      "name": "achivements (1).jpeg",
+      "ext": ".jpeg",
+      "bytes": 190818,
+      "hash": "36f39ddd02d3"
+    },
+    {
+      "name": "achivements (2).jpeg",
+      "ext": ".jpeg",
+      "bytes": 190818,
+      "hash": "36f39ddd02d3"
+    },
+    {
+      "name": "achivements (3).jpeg",
+      "ext": ".jpeg",
+      "bytes": 184729,
+      "hash": "1a070b91e671"
+    },
+    {
+      "name": "c-advanced.png",
+      "ext": ".png",
+      "bytes": 39668,
+      "hash": "ea5a46bc09bb"
+    },
+    {
+      "name": "c-essentials-1.1.png",
+      "ext": ".png",
+      "bytes": 39635,
+      "hash": "a00d09a8d0f3"
+    },
+    {
+      "name": "c-essentials-1.png",
+      "ext": ".png",
+      "bytes": 41222,
+      "hash": "80807f2485c3"
+    },
+    {
+      "name": "c-essentials-2.png",
+      "ext": ".png",
+      "bytes": 40201,
+      "hash": "f82f2a0b9fc0"
+    },
+    {
+      "name": "Charan_Kumar_Reddy_Portfolio_All_In_One.zip",
+      "ext": ".zip",
+      "bytes": 441871,
+      "hash": "a2714dc2c73a"
+    },
+    {
+      "name": "Charan_Kumar_Reddy_Resume_updated.pdf",
+      "ext": ".pdf",
+      "bytes": 67268,
+      "hash": "9d373af39089"
+    },
+    {
+      "name": "Charan_Kumar_Reddy_Resume.pdf",
+      "ext": ".pdf",
+      "bytes": 67535,
+      "hash": "8d639726e38e"
+    },
+    {
+      "name": "charan_portfolio_complete.html",
+      "ext": ".html",
+      "bytes": 52193,
+      "hash": "2f88e1e39a61"
+    },
+    {
+      "name": "charan-portfolio-all-in-one.html",
+      "ext": ".html",
+      "bytes": 52193,
+      "hash": "2f88e1e39a61"
+    },
+    {
+      "name": "create-your-first-gemini-enterprise-application.png",
+      "ext": ".png",
+      "bytes": 37882,
+      "hash": "f637e5daab7a"
+    },
+    {
+      "name": "crud-operations-in-mongodb.1.png",
+      "ext": ".png",
+      "bytes": 52822,
+      "hash": "1db69eec365f"
+    },
+    {
+      "name": "ethical-hacker.png",
+      "ext": ".png",
+      "bytes": 38335,
+      "hash": "6b0c5c30bb3d"
+    },
+    {
+      "name": "excel-essentials-for-data-analytics.png",
+      "ext": ".png",
+      "bytes": 175353,
+      "hash": "eb27f0caaeb1"
+    },
+    {
+      "name": "from-relational-model-sql-to-mongodbs-document-mode.1.png",
+      "ext": ".png",
+      "bytes": 25725,
+      "hash": "139a9c812db3"
+    },
+    {
+      "name": "getting-started-with-artificial-intelligence.png",
+      "ext": ".png",
+      "bytes": 35312,
+      "hash": "225249ad9182"
+    },
+    {
+      "name": "google-agile-essentials.1.png",
+      "ext": ".png",
+      "bytes": 64028,
+      "hash": "d2550ee1d247"
+    },
+    {
+      "name": "google-ai-essentials-v1.png",
+      "ext": ".png",
+      "bytes": 44441,
+      "hash": "ef333eaf5e0f"
+    },
+    {
+      "name": "google-ai-professional-certificate.png",
+      "ext": ".png",
+      "bytes": 58293,
+      "hash": "60127c6e97c3"
+    },
+    {
+      "name": "index.html",
+      "ext": ".html",
+      "bytes": 52193,
+      "hash": "2f88e1e39a61"
+    },
+    {
+      "name": "introduction-to-cybersecurity.png",
+      "ext": ".png",
+      "bytes": 43316,
+      "hash": "423538e536f0"
+    },
+    {
+      "name": "introduction-to-red-hat-openshift-applications-do10.1.png",
+      "ext": ".png",
+      "bytes": 36111,
+      "hash": "2e8599cef3bf"
+    },
+    {
+      "name": "microsoft-certified-power-platform-fundamentals.png",
+      "ext": ".png",
+      "bytes": 38718,
+      "hash": "2ce198a0b3ae"
+    },
+    {
+      "name": "profile.jpg",
+      "ext": ".jpg",
+      "bytes": 94407,
+      "hash": "c6794b6b5bf5"
+    },
+    {
+      "name": "project-bus-booking.png",
+      "ext": ".png",
+      "bytes": 19402,
+      "hash": "53d984468e58"
+    },
+    {
+      "name": "project-medical-chatboard.png",
+      "ext": ".png",
+      "bytes": 19270,
+      "hash": "e0b7a06fe17f"
+    },
+    {
+      "name": "project-online-quiz.png",
+      "ext": ".png",
+      "bytes": 17458,
+      "hash": "b925f545be7d"
+    },
+    {
+      "name": "project-performance-tracker.png",
+      "ext": ".png",
+      "bytes": 19496,
+      "hash": "edc9e139cd35"
+    },
+    {
+      "name": "project-portfolio.png",
+      "ext": ".png",
+      "bytes": 18812,
+      "hash": "932f8a5dc2cc"
+    },
+    {
+      "name": "project-thunder-thursday.png",
+      "ext": ".png",
+      "bytes": 18197,
+      "hash": "f2015ae5812f"
+    },
+    {
+      "name": "python-essentials-1.1.png",
+      "ext": ".png",
+      "bytes": 37055,
+      "hash": "f27274368667"
+    },
+    {
+      "name": "red-hat-system-administration-ii-rh134-rha-ver-9-3.png",
+      "ext": ".png",
+      "bytes": 39906,
+      "hash": "a03901b013aa"
+    },
+    {
+      "name": "script.js",
+      "ext": ".js",
+      "bytes": 2870,
+      "hash": "36104485ec7a"
+    },
+    {
+      "name": "styles.css",
+      "ext": ".css",
+      "bytes": 12069,
+      "hash": "0be49920af44"
+    },
+    {
+      "name": "vercel-projects.json",
+      "ext": ".json",
+      "bytes": 8919,
+      "hash": "b2c4ba701257"
+    }
+  ],
+  "counts": {
+    "projects": 24,
+    "liveVercelProjects": 17,
+    "certifications": 24,
+    "visualBadges": 18,
+    "skills": 35,
+    "experience": 3,
+    "education": 3,
+    "achievements": 5,
+    "socialLinks": 7
+  },
+  "deduplicatedVercelIds": [
+    6,
+    9
+  ],
+  "writtenFiles": {
+    "profile.json": true,
+    "projects.json": true,
+    "skills.json": true,
+    "experience.json": true,
+    "education.json": true,
+    "certifications.json": true,
+    "achievements.json": true,
+    "social-links.json": true,
+    "coding-profiles.json": true,
+    "portfolio-settings.json": true
+  },
+  "flags": [
+    {
+      "severity": "warning",
+      "area": "Resume Discrepancy",
+      "message": "Charan_Kumar_Reddy_Resume_updated.pdf lists CGPA 7.50, whereas Charan_Kumar_Reddy_Resume.pdf lists CGPA 7.49 with semester scores (Sem 1: 8.35, Sem 2: 7.95, Sem 3: 6.95, Sem 4: 6.70). Using 7.50 from the updated resume as primary and noting 7.49 semester history in details."
+    },
+    {
+      "severity": "info",
+      "area": "LinkedIn URL Format",
+      "message": "Resume PDF prints linkedin.com/in/charan-kumar-reddy-kondavaripalli, while existing index.html links to https://www.linkedin.com/in/charan-kumar-reddy-kondavaripalli-a824a0336/. Using the full direct profile URL from index.html."
+    },
+    {
+      "severity": "info",
+      "area": "Privacy Redaction",
+      "message": "Postal code (515001) and phone number (+91 94409 17281) present in the raw resume PDFs are redacted from default public display to protect personal privacy; only city/state (Anantapur, Andhra Pradesh, India) and professional email/social links are published by default."
+    },
+    {
+      "severity": "info",
+      "area": "Duplicate Asset",
+      "message": "achivements (1).jpeg and achivements (2).jpeg are byte-identical (SHA-256 prefix 36f39ddd02d3). Deduplicated in public achievements gallery while preserving original files."
+    },
+    {
+      "severity": "warning",
+      "area": "Duplicate Vercel Project",
+      "message": "Removed duplicate entry #6 \"Capstone Model with Error Analysis (alternate)\" (https://capstone-model-with-error-analysis-six.vercel.app) because it shares GitHub repository https://github.com/reddycharankumar513-dotcom/Capstone-model-with-error-analysis with #7 \"Capstone Model with Error Analysis\"."
+    },
+    {
+      "severity": "warning",
+      "area": "Duplicate / Conflicting Vercel Entry",
+      "message": "Excluded duplicate entry #9 \"Aircraft Predictive Maintenance (38bt)\" (aircraft-predictive-maintenance-using-machine-learning-38bt) whose github_url points to Aviation-Analytics-Dashboard rather than Aircraft-Predictive-Maintenance; kept canonical #10 \"Aircraft Predictive Maintenance using ML\"."
+    },
+    {
+      "severity": "warning",
+      "area": "Vercel Deployment Status",
+      "message": "Project \"Hospital Management System\" (frontend) has latest_production_status=\"ERROR\" in vercel-projects.json. Marked as Deployment Error and suppressed live preview button while preserving GitHub link."
+    }
+  ]
+}

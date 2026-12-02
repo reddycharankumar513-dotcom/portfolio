@@ -1,0 +1,480 @@
+[
+  {
+    "id": "google-ai-professional-certificate",
+    "title": "Google AI Professional Certificate",
+    "organization": "Google",
+    "category": "AI & Generative AI",
+    "badgeImage": "/badges/google-ai-professional-certificate.png",
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Artificial Intelligence",
+      "Generative AI",
+      "LLMs",
+      "Responsible AI"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 1
+  },
+  {
+    "id": "google-ai-essentials",
+    "title": "Google AI Essentials",
+    "organization": "Google / Coursera",
+    "category": "AI & Generative AI",
+    "badgeImage": "/badges/google-ai-essentials-v1.png",
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Generative AI",
+      "Prompt Engineering",
+      "AI Workflows"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 2
+  },
+  {
+    "id": "google-cloud-gemini-enterprise",
+    "title": "Create Your First Gemini Enterprise Application",
+    "organization": "Google Cloud",
+    "category": "AI & Generative AI",
+    "badgeImage": "/badges/create-your-first-gemini-enterprise-application.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Gemini API",
+      "Google Cloud",
+      "Enterprise AI"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 3
+  },
+  {
+    "id": "google-agile-essentials",
+    "title": "Google Agile Essentials",
+    "organization": "Google",
+    "category": "Data & Business Tools",
+    "badgeImage": "/badges/google-agile-essentials.1.png",
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Agile",
+      "Team Leadership",
+      "Sprint Planning"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 4
+  },
+  {
+    "id": "microsoft-power-platform-fundamentals",
+    "title": "Microsoft Certified: Power Platform Fundamentals",
+    "organization": "Microsoft",
+    "category": "Data & Business Tools",
+    "badgeImage": "/badges/microsoft-certified-power-platform-fundamentals.png",
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Power Platform",
+      "Power BI",
+      "Low-Code Automation"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 5
+  },
+  {
+    "id": "red-hat-rh134",
+    "title": "Red Hat System Administration II (RH134)",
+    "organization": "Red Hat",
+    "category": "Cloud & Linux",
+    "badgeImage": "/badges/red-hat-system-administration-ii-rh134-rha-ver-9-3.png",
+    "credentialType": "Training Course",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Linux",
+      "Red Hat Enterprise Linux",
+      "System Administration"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 6
+  },
+  {
+    "id": "red-hat-openshift-do101",
+    "title": "Introduction to Red Hat OpenShift Applications (DO101)",
+    "organization": "Red Hat",
+    "category": "Cloud & Linux",
+    "badgeImage": "/badges/introduction-to-red-hat-openshift-applications-do10.1.png",
+    "credentialType": "Course Attendance",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "OpenShift",
+      "Containers",
+      "Cloud Deployment"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 7
+  },
+  {
+    "id": "ibm-getting-started-with-ai",
+    "title": "Getting Started with Artificial Intelligence",
+    "organization": "IBM SkillsBuild",
+    "category": "AI & Generative AI",
+    "badgeImage": "/badges/getting-started-with-artificial-intelligence.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "NLP"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 8
+  },
+  {
+    "id": "ibm-excel-data-analytics",
+    "title": "Excel Essentials for Data Analytics",
+    "organization": "IBM SkillsBuild",
+    "category": "Data & Business Tools",
+    "badgeImage": "/badges/excel-essentials-for-data-analytics.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "MS Excel",
+      "Data Analytics",
+      "Data Cleaning"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 9
+  },
+  {
+    "id": "cisco-ethical-hacker",
+    "title": "Ethical Hacker",
+    "organization": "Cisco",
+    "category": "Cybersecurity",
+    "badgeImage": "/badges/ethical-hacker.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Ethical Hacking",
+      "Cybersecurity",
+      "Vulnerability Assessment"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 10
+  },
+  {
+    "id": "cisco-intro-cybersecurity",
+    "title": "Introduction to Cybersecurity",
+    "organization": "Cisco",
+    "category": "Cybersecurity",
+    "badgeImage": "/badges/introduction-to-cybersecurity.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Cybersecurity",
+      "Network Security",
+      "Threat Awareness"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 11
+  },
+  {
+    "id": "cisco-python-essentials-1",
+    "title": "Python Essentials 1",
+    "organization": "Cisco",
+    "category": "Programming",
+    "badgeImage": "/badges/python-essentials-1.1.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Python",
+      "Data Structures",
+      "Problem Solving"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 12
+  },
+  {
+    "id": "cisco-cpp-advanced",
+    "title": "C++ Advanced",
+    "organization": "Cisco",
+    "category": "Programming",
+    "badgeImage": "/badges/c-advanced.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "C++",
+      "Object-Oriented Programming",
+      "STL"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 13
+  },
+  {
+    "id": "cisco-cpp-essentials-2",
+    "title": "C++ Essentials 2",
+    "organization": "Cisco",
+    "category": "Programming",
+    "badgeImage": "/badges/c-essentials-2.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "C++",
+      "Object-Oriented Programming"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 14
+  },
+  {
+    "id": "cisco-cpp-essentials-1",
+    "title": "C++ Essentials 1",
+    "organization": "Cisco",
+    "category": "Programming",
+    "badgeImage": "/badges/c-essentials-1.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "C++",
+      "Programming Fundamentals"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 15
+  },
+  {
+    "id": "cisco-c-essentials-1",
+    "title": "C Essentials 1",
+    "organization": "Cisco",
+    "category": "Programming",
+    "badgeImage": "/badges/c-essentials-1.1.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "C",
+      "Programming Fundamentals"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 16
+  },
+  {
+    "id": "mongodb-crud-operations",
+    "title": "CRUD Operations in MongoDB",
+    "organization": "MongoDB",
+    "category": "Databases",
+    "badgeImage": "/badges/crud-operations-in-mongodb.1.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "MongoDB",
+      "NoSQL",
+      "CRUD"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 17
+  },
+  {
+    "id": "mongodb-relational-to-document",
+    "title": "From Relational Model (SQL) to MongoDB Document Model",
+    "organization": "MongoDB",
+    "category": "Databases",
+    "badgeImage": "/badges/from-relational-model-sql-to-mongodbs-document-mode.1.png",
+    "credentialType": "Digital Badge",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "MongoDB",
+      "SQL",
+      "Schema Design"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 18
+  },
+  {
+    "id": "red-hat-rh124",
+    "title": "Red Hat System Administration I (RH124)",
+    "organization": "Red Hat",
+    "category": "Cloud & Linux",
+    "badgeImage": null,
+    "credentialType": "Training Course",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Linux",
+      "Red Hat",
+      "System Administration"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 19
+  },
+  {
+    "id": "red-hat-rhcsa-progress",
+    "title": "Red Hat Certified System Administrator (RHCSA)",
+    "organization": "Red Hat",
+    "category": "Cloud & Linux",
+    "badgeImage": null,
+    "credentialType": "In Progress",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Linux",
+      "RHEL",
+      "System Administration"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 20
+  },
+  {
+    "id": "microsoft-office-specialist",
+    "title": "Microsoft Office Specialist",
+    "organization": "Microsoft",
+    "category": "Data & Business Tools",
+    "badgeImage": null,
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "MS Office",
+      "MS Excel",
+      "Productivity"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 21
+  },
+  {
+    "id": "google-cloud-genai-llms",
+    "title": "Generative AI, LLMs, Responsible AI, Image Generation & Prompt Engineering",
+    "organization": "Google Cloud",
+    "category": "AI & Generative AI",
+    "badgeImage": null,
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Generative AI",
+      "LLMs",
+      "Responsible AI",
+      "Prompt Engineering"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 22
+  },
+  {
+    "id": "anthropic-skilljar",
+    "title": "Anthropic SkillJar Certificates",
+    "organization": "Anthropic",
+    "category": "AI & Generative AI",
+    "badgeImage": null,
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Claude API",
+      "Prompt Engineering",
+      "AI Engineering"
+    ],
+    "recent": true,
+    "published": true,
+    "needsReview": false,
+    "order": 23
+  },
+  {
+    "id": "elements-of-ai",
+    "title": "Elements of AI",
+    "organization": "University of Helsinki / MinnaLearn",
+    "category": "AI & Generative AI",
+    "badgeImage": null,
+    "credentialType": "Certification",
+    "issueDate": null,
+    "expiryDate": null,
+    "verificationUrl": null,
+    "skills": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "recent": false,
+    "published": true,
+    "needsReview": false,
+    "order": 24
+  }
+]

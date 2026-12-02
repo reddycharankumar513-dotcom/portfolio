@@ -1,0 +1,72 @@
+[
+  {
+    "id": "eduexpose-ai-trainee",
+    "organization": "Eduexpose Pvt. Ltd.",
+    "position": "Artificial Intelligence Trainee",
+    "location": "Online",
+    "startDate": "May 2026",
+    "endDate": "July 2026",
+    "status": "Completed",
+    "type": "Internship / Traineeship",
+    "responsibilities": [
+      "Worked on live artificial intelligence projects under industry experts.",
+      "Gained practical exposure to machine learning.",
+      "Developed an understanding of end-to-end model deployment."
+    ],
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Model Deployment"
+    ],
+    "achievements": [],
+    "published": true,
+    "order": 1
+  },
+  {
+    "id": "aditya-mini-projects-lead",
+    "organization": "Aditya University",
+    "position": "Team Leader — Academic Software & AI Mini-Projects",
+    "location": "Andhra Pradesh, India",
+    "startDate": "2024",
+    "endDate": "Present",
+    "status": "Ongoing",
+    "type": "Leadership",
+    "responsibilities": [
+      "Team Leader for three Aditya University mini-projects.",
+      "Collaborated across full-stack, desktop, and data mining workflows."
+    ],
+    "skills": [
+      "Team Leadership",
+      "React",
+      "Node.js",
+      "Java",
+      "SQL"
+    ],
+    "achievements": [],
+    "published": true,
+    "order": 2
+  },
+  {
+    "id": "nss-coordinator",
+    "organization": "National Service Scheme (NSS) — Aditya University",
+    "position": "NSS Coordinator",
+    "location": "Andhra Pradesh, India",
+    "startDate": "2024",
+    "endDate": "Present",
+    "status": "Ongoing",
+    "type": "Community",
+    "responsibilities": [
+      "Coordinated NSS campus activities and community engagement initiatives.",
+      "Participated in hackathons and project-based learning."
+    ],
+    "skills": [
+      "Communication",
+      "Team Collaboration",
+      "Time Management"
+    ],
+    "achievements": [],
+    "published": true,
+    "order": 3
+  }
+]

@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "real-time-sentiment-analysis-using-web-scrapping-q6tv",
+    "slug": "real-time-sentiment-analysis",
+    "name": "Real-Time Sentiment Analysis",
+    "tagline": "Live web scraping and NLP sentiment classification pipeline",
+    "description": "End-to-end sentiment analysis tool combining automated web scraping with NLP scoring to track live public opinion trends.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Real-Time Sentiment Analysis using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Real-Time Sentiment Analysis with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Automated text scraping",
+      "Real-time polarity classification",
+      "Live Vercel frontend"
+    ],
+    "techStack": [
+      "Python",
+      "Web Scraping",
+      "NLP",
+      "Sentiment Analysis"
+    ],
+    "category": "Machine Learning",
+    "status": "Live",
+    "vercelProject": "real-time-sentiment-analysis-using-web-scrapping-q6tv",
+    "liveUrl": "https://real-time-sentiment-analysis-using-smoky.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Real-Time-Sentiment-Analysis-Using-Web-Scrapping",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/real-time-sentiment-analysis-using-web-scrapping-q6tv",
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 1,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "pipelines-and-cross-validation",
+    "slug": "pipelines-and-cross-validation",
+    "name": "Pipelines and Cross Validation",
+    "tagline": "Reproducible Scikit-learn ML pipelines and k-fold validation benchmark",
+    "description": "Machine learning experimentation app demonstrating structured preprocessing pipelines, leakage prevention, and k-fold cross-validation evaluation.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Pipelines and Cross Validation using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Pipelines and Cross Validation with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Automated preprocessing + estimator pipelines",
+      "K-fold model benchmarking",
+      "Live showcase"
+    ],
+    "techStack": [
+      "Python",
+      "Scikit-learn",
+      "ML Pipelines",
+      "Cross Validation"
+    ],
+    "category": "Machine Learning",
+    "status": "Live",
+    "vercelProject": "pipelines-and-cross-validation",
+    "liveUrl": "https://pipelines-and-cross-validation.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Pipelines-and-cross-Validation",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/pipelines-and-cross-validation",
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 2,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "online-quiz-application-system-ijno",
+    "slug": "online-quiz-application",
+    "name": "Online Quiz Application",
+    "tagline": "MERN stack quiz app with RBAC & AI-driven eligibility scoring",
+    "description": "A MERN stack quiz application featuring authentication, role-based access control and AI-driven eligibility scoring. Led the development team.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Online Quiz Application using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Online Quiz Application with modular code structure and automated Vercel deployment.",
+    "features": [
+      "JWT authentication with role-based access control",
+      "AI-driven candidate eligibility scoring via Gemini API",
+      "Led the development team from architecture to deployment"
+    ],
+    "techStack": [
+      "React 18",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "JWT",
+      "Gemini API"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "online-quiz-application-system-ijno",
+    "liveUrl": "https://online-quiz-application-system-ijno.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Online-quiz-application-system",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/online-quiz-application-system-ijno",
+    "screenshot": "/projects/project-online-quiz.png",
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 3,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "online-bus-booking-system",
+    "slug": "online-bus-booking-system",
+    "name": "Online Bus Booking System",
+    "tagline": "Scheduling, seat allocation & booking workflow system (Java / Web)",
+    "description": "Directed development of a multi-module booking system featuring interactive seat allocation, route scheduling, and relational MySQL persistence, alongside a deployed web showcase.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Online Bus Booking System using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Online Bus Booking System with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Interactive seat allocation and route search",
+      "Relational MySQL schema with transactional JDBC operations",
+      "Online showcase deployed via Vercel"
+    ],
+    "techStack": [
+      "Java Swing",
+      "MySQL",
+      "JDBC",
+      "Web Showcase"
+    ],
+    "category": "Desktop Applications",
+    "status": "Live",
+    "vercelProject": "online-bus-booking-system",
+    "liveUrl": "https://online-bus-booking-system-rho.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Online_bus_booking_system",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/online-bus-booking-system",
+    "screenshot": "/projects/project-bus-booking.png",
+    "year": "2025",
+    "featured": false,
+    "published": true,
+    "order": 4,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "industrial-defect-detection-using-computer-vision",
+    "slug": "industrial-defect-detection-using-computer-vision",
+    "name": "Industrial Defect Detection Using Computer Vision",
+    "tagline": "Computer vision model detecting and classifying defects in industrial images",
+    "description": "A computer vision model trained and evaluated to detect and classify defects in industrial images.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Industrial Defect Detection Using Computer Vision using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Industrial Defect Detection Using Computer Vision with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Automated image preprocessing and feature extraction",
+      "Defect classification and localization evaluation",
+      "Interactive web showcase deployed on Vercel"
+    ],
+    "techStack": [
+      "Python",
+      "OpenCV",
+      "Computer Vision"
+    ],
+    "category": "Computer Vision",
+    "status": "Live",
+    "vercelProject": "industrial-defect-detection-using-computer-vision",
+    "liveUrl": "https://industrial-defect-detection-using-c.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Industrial-Defect-Detection-Using-Computer-Vision",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/industrial-defect-detection-using-computer-vision",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 5,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "capstone-model-with-error-analysis",
+    "slug": "capstone-model-with-error-analysis",
+    "name": "Capstone Model with Error Analysis",
+    "tagline": "ML capstone evaluation with residual diagnostics and error breakdown",
+    "description": "Capstone machine learning project focused on systematic error analysis, confusion/residual diagnostics, and model iteration.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Capstone Model with Error Analysis using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Capstone Model with Error Analysis with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Systematic error slice inspection",
+      "Model performance diagnostics",
+      "Live Vercel showcase"
+    ],
+    "techStack": [
+      "Python",
+      "Machine Learning",
+      "Error Analysis",
+      "Data Science"
+    ],
+    "category": "Machine Learning",
+    "status": "Live",
+    "vercelProject": "capstone-model-with-error-analysis",
+    "liveUrl": "https://capstone-model-with-error-analysis.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Capstone-model-with-error-analysis",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/capstone-model-with-error-analysis",
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 6,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts",
+    "slug": "aviation-analytics-dashboard",
+    "name": "Aviation Analytics Dashboard",
+    "tagline": "Interactive dashboard visualizing aviation data and operational trends",
+    "description": "An interactive dashboard for visualizing aviation data and identifying operational trends.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Aviation Analytics Dashboard using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Aviation Analytics Dashboard with modular code structure and automated Vercel deployment.",
+    "features": [
+      "SQL-backed aggregation and analytical querying",
+      "Trend visualizations across operational KPIs",
+      "Deployed interactive dashboard on Vercel"
+    ],
+    "techStack": [
+      "Python",
+      "Pandas",
+      "Matplotlib",
+      "SQL"
+    ],
+    "category": "Data Analytics",
+    "status": "Live",
+    "vercelProject": "aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts",
+    "liveUrl": "https://aviation-analytics-dashboard-using.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Aviation-Analytics-Dashboard-Using-Python-SQL-and-Power-BI-Concepts",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 7,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "aircraft-predictive-maintenance-using-machine-learning",
+    "slug": "aircraft-predictive-maintenance",
+    "name": "Aircraft Predictive Maintenance",
+    "tagline": "ML model analyzing aircraft sensor & maintenance data to predict failures",
+    "description": "A machine learning project that analyzes aircraft sensor and maintenance data to predict component failures.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Aircraft Predictive Maintenance using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Aircraft Predictive Maintenance with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Sensor telemetry cleaning and exploratory data analysis",
+      "Predictive failure classification & regression benchmarking",
+      "Live interactive project dashboard on Vercel"
+    ],
+    "techStack": [
+      "Python",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "category": "Machine Learning",
+    "status": "Live",
+    "vercelProject": "aircraft-predictive-maintenance-using-machine-learning",
+    "liveUrl": "https://aircraft-predictive-maintenance-usi.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Aircraft-Predictive-Maintenance-Using-Machine-Learning",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/aircraft-predictive-maintenance-using-machine-learning",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 8,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "ai-medical-chatboard",
+    "slug": "ai-medical-chatbot",
+    "name": "AI Medical Chatbot",
+    "tagline": "NLP-powered medical query and preliminary symptom guidance assistant",
+    "description": "AI-powered healthcare conversational assistant built to answer health-related queries and provide preliminary symptom guidance using NLP and Gemini API.",
+    "problemStatement": "Deliver a reliable, accessible implementation for AI Medical Chatbot using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented AI Medical Chatbot with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Preliminary symptom evaluation through conversational NLP",
+      "Structured medical prompt isolation and safety guidance",
+      "Connected medical knowledge base for health queries"
+    ],
+    "techStack": [
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "Streamlit",
+      "Gemini API"
+    ],
+    "category": "AI & Generative AI",
+    "status": "Live",
+    "vercelProject": "ai-medical-chatboard",
+    "liveUrl": "https://ai-medical-chatboard.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/AI-MEDICAL-CHATBOARD",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/ai-medical-chatboard",
+    "screenshot": "/projects/project-medical-chatboard.png",
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 9,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "swiggy-hackathon",
+    "slug": "swiggy-hackathon",
+    "name": "Swiggy Hackathon",
+    "tagline": "Hackathon prototype built for food-tech & delivery workflow innovation",
+    "description": "Rapidly prototyped hackathon web application built during competitive hackathon sprint and deployed to Vercel.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Swiggy Hackathon using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Swiggy Hackathon with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Hackathon rapid prototype",
+      "Interactive web interface",
+      "Deployed on Vercel"
+    ],
+    "techStack": [
+      "React",
+      "JavaScript",
+      "Web App",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "swiggy-hackathon",
+    "liveUrl": "https://swiggy-hackathon.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/swiggy_hackathon",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/swiggy-hackathon",
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 10,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "aditya-learning-portel",
+    "slug": "learnova-student",
+    "name": "Learnova Student",
+    "tagline": "University student learning portal and academic resource platform",
+    "description": "Deployed student learning portal built for academic workflows, structured coursework navigation, and collaborative student access.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Learnova Student using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Learnova Student with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Student learning hub",
+      "Responsive academic portal",
+      "Production Vercel deployment"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Next.js / Web",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "aditya-learning-portel",
+    "liveUrl": "https://aditya-learning-portel.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/aditya-learning-portel",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/aditya-learning-portel",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 11,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "bharatsahayak-ai-powered-government-scheme-assistant",
+    "slug": "bharatsahayak-ai",
+    "name": "BharatSahayak AI",
+    "tagline": "AI-powered government scheme discovery & eligibility assistant",
+    "description": "Intelligent civic assistant helping citizens discover, filter, and understand public government schemes using conversational AI workflows.",
+    "problemStatement": "Deliver a reliable, accessible implementation for BharatSahayak AI using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented BharatSahayak AI with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Conversational scheme assistance",
+      "Citizen-focused guidance",
+      "Live production deployment"
+    ],
+    "techStack": [
+      "Python / JS",
+      "Generative AI",
+      "LLM",
+      "Web App",
+      "Vercel"
+    ],
+    "category": "AI & Generative AI",
+    "status": "Live",
+    "vercelProject": "bharatsahayak-ai-powered-government-scheme-assistant",
+    "liveUrl": "https://bharatsahayak-ai-powered-government.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/BharatSahayak-AI-Powered-Government-Scheme-Assistant",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/bharatsahayak-ai-powered-government-scheme-assistant",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 12,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "bharat-healthconnect",
+    "slug": "bharat-healthconnect",
+    "name": "Bharat HealthConnect",
+    "tagline": "Digital healthcare connectivity & patient access web platform",
+    "description": "Healthcare web application connecting patients with digital health services, structured records, and streamlined consultation workflows.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Bharat HealthConnect using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Bharat HealthConnect with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Patient-centric healthcare workflows",
+      "Responsive UI",
+      "Deployed on Vercel"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Healthcare Web",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "bharat-healthconnect",
+    "liveUrl": "https://bharat-healthconnect.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Bharat-HealthConnect",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/bharat-healthconnect",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 13,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "frontend",
+    "slug": "hospital-management-system",
+    "name": "Hospital Management System",
+    "tagline": "Hospital patient, bed allocation, appointment & pharmacy management system",
+    "description": "Multi-module hospital management platform supporting patient registration, bed allocation, appointment scheduling, and pharmacy records.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Hospital Management System using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Hospital Management System with modular code structure.",
+    "features": [
+      "Patient & appointment modules",
+      "Bed allocation & pharmacy workflows"
+    ],
+    "techStack": [
+      "React",
+      "Frontend",
+      "REST API",
+      "Database"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Deployment Error",
+    "vercelProject": "frontend",
+    "liveUrl": null,
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Hospitial-Management-System-",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/frontend",
+    "screenshot": null,
+    "year": "2025",
+    "featured": false,
+    "published": true,
+    "order": 14,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Source code published on GitHub; Vercel deployment currently flagged ERROR and requires rebuild."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "frontend-4rky",
+    "slug": "docutrust-crag",
+    "name": "DocuTrust (CRAG)",
+    "tagline": "Enterprise document verification & Corrective RAG platform",
+    "description": "An enterprise-grade document trust and Retrieval-Augmented Generation platform for intelligent document processing, semantic search, and verifiable Q&A.",
+    "problemStatement": "Deliver a reliable, accessible implementation for DocuTrust (CRAG) using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented DocuTrust (CRAG) with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Document ingestion and semantic chunking pipeline",
+      "Context-aware Q&A generation with trust verification",
+      "Live deployed web interface backed by DocuTrust repository"
+    ],
+    "techStack": [
+      "Python",
+      "LangChain",
+      "React",
+      "Vector DB",
+      "LLM"
+    ],
+    "category": "AI & Generative AI",
+    "status": "Live",
+    "vercelProject": "frontend-4rky",
+    "liveUrl": "https://frontend-4rky.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/DocuTrust",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/frontend-4rky",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 15,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "geo-vertex",
+    "slug": "geovertex",
+    "name": "GeoVertex",
+    "tagline": "Geospatial visualization and spatial intelligence web app",
+    "description": "Interactive geospatial web platform for exploring location intelligence, spatial coordinates, and visual map workflows.",
+    "problemStatement": "Deliver a reliable, accessible implementation for GeoVertex using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented GeoVertex with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Interactive spatial interface",
+      "Modern frontend architecture",
+      "Live production deployment"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Geospatial UI",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "geo-vertex",
+    "liveUrl": "https://geo-vertex.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/GeoVertex",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/geo-vertex",
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 16,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "charan-portfolio-all-in-one",
+    "slug": "personal-portfolio-v1",
+    "name": "Personal Portfolio (v1)",
+    "tagline": "Previous all-in-one HTML/CSS/JS personal developer portfolio",
+    "description": "Original responsive single-page portfolio showcasing early projects, certifications, and resume before upgrading to the Next.js AI Portfolio OS.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Personal Portfolio (v1) using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Personal Portfolio (v1) with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Responsive layout",
+      "Custom cursor & scroll reveal animations"
+    ],
+    "techStack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "charan-portfolio-all-in-one",
+    "liveUrl": "https://charan-portfolio-all-in-one.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/portfolio",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/charan-portfolio-all-in-one",
+    "screenshot": "/projects/project-portfolio.png",
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 17,
+    "source": "vercel-json+resume",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "q-greenfleet-complete",
+    "slug": "q-greenfleet",
+    "name": "Q-GreenFleet",
+    "tagline": "Smart eco-fleet optimization and green logistics web platform",
+    "description": "Fleet analytics and optimization platform designed for sustainable routing, vehicle monitoring, and green logistics operations.",
+    "problemStatement": "Deliver a reliable, accessible implementation for Q-GreenFleet using clean architecture and reproducible workflows.",
+    "proposedSolution": "Designed and implemented Q-GreenFleet with modular code structure and automated Vercel deployment.",
+    "features": [
+      "Fleet overview & operational tracking",
+      "Eco-routing focus",
+      "Live Vercel production release"
+    ],
+    "techStack": [
+      "React",
+      "JavaScript / TypeScript",
+      "Analytics",
+      "Vercel"
+    ],
+    "category": "Full-Stack Development",
+    "status": "Live",
+    "vercelProject": "q-greenfleet-complete",
+    "liveUrl": "https://q-greenfleet-complete.vercel.app",
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Q-GREENFLEET-",
+    "vercelDashboardUrl": "https://vercel.com/filecuserscharadownloadscharanportfoli/q-greenfleet-complete",
+    "screenshot": null,
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 18,
+    "source": "vercel-json",
+    "architectureNote": "Metadata verified from workspace vercel-projects.json and resume records; architectural summary reflects only documented stack and repository capabilities.",
+    "challenges": [
+      "Ensuring clean data validation and consistent edge-case handling across environments.",
+      "Integrating modular components for maintainable deployment."
+    ],
+    "results": [
+      "Successfully deployed to production on Vercel with verified GitHub source repository."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "thunder-thursday",
+    "slug": "thunder-thursday",
+    "name": "Thunder Thursday",
+    "tagline": "Cultural event management platform with live voting, registrations, OTP login & admin panel",
+    "description": "A cultural event management platform with mobile applications, event registration, live voting, OTP login and an administrative panel.",
+    "problemStatement": "Campus cultural events require real-time audience voting, secure student verification, and centralized coordinator scheduling without bottlenecks.",
+    "proposedSolution": "Developed a cross-platform Flutter client backed by Node.js/Express REST APIs, PostgreSQL relational schemas, and Firebase OTP authentication.",
+    "features": [
+      "Live performance voting engine with real-time updates",
+      "OTP-based student authentication via Firebase",
+      "Administrative panel for event schedules and registrations"
+    ],
+    "techStack": [
+      "Flutter",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Firebase"
+    ],
+    "category": "Full-Stack and Mobile Application",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Thunder-Thursday",
+    "vercelDashboardUrl": null,
+    "screenshot": "/projects/project-thunder-thursday.png",
+    "year": "2026",
+    "featured": true,
+    "published": true,
+    "order": 19,
+    "source": "resume+html",
+    "architectureNote": "Verified from both resume PDFs, existing index.html, and project-thunder-thursday.png asset.",
+    "challenges": [
+      "Synchronizing live voting state across concurrent mobile clients and PostgreSQL persistence."
+    ],
+    "results": [
+      "Delivered complete mobile + backend cultural event workflow."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "student-performance-tracker",
+    "slug": "student-performance-tracker",
+    "name": "Student Performance Tracker",
+    "tagline": "KNN imputation and WEKA classification on 708 student records",
+    "description": "A student performance analysis system using KNN imputation and WEKA classification on 708 student records for trend visualization and accuracy benchmarking.",
+    "problemStatement": "Raw academic datasets often contain missing records and noisy attributes that distort early intervention analytics.",
+    "proposedSolution": "Cleaned records using KNN imputation and benchmarked classification models in WEKA.",
+    "features": [
+      "KNN missing-value imputation across 708 academic records",
+      "WEKA classifier accuracy benchmarking",
+      "Academic performance trend visualization"
+    ],
+    "techStack": [
+      "KNN Imputation",
+      "WEKA",
+      "Data Mining",
+      "Classification"
+    ],
+    "category": "Machine Learning & Data Mining",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": "https://github.com/reddycharankumar513-dotcom/Student_Performancetracking_and_analysis_system",
+    "vercelDashboardUrl": null,
+    "screenshot": "/projects/project-performance-tracker.png",
+    "year": "2025",
+    "featured": true,
+    "published": true,
+    "order": 20,
+    "source": "resume+html",
+    "architectureNote": "Verified from both resume PDFs, index.html, and project-performance-tracker.png.",
+    "challenges": [
+      "Handling missing attributes reliably without introducing bias into classification benchmarks."
+    ],
+    "results": [
+      "Processed 708 student records with benchmarked classification accuracy."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "cicd-pipeline-rest-api",
+    "slug": "cicd-pipeline-rest-api",
+    "name": "CI/CD Pipeline for a REST API",
+    "tagline": "Automated pipeline building, testing & deploying REST API changes on every commit",
+    "description": "An automated pipeline that builds, tests and deploys REST API changes on every commit, identifying failures before release.",
+    "problemStatement": "Manual API deployments risk shipping untested changes and inconsistent environment configurations.",
+    "proposedSolution": "Implemented automated commit-triggered build, test execution, and release gating.",
+    "features": [
+      "Commit-triggered build & automated test execution",
+      "Pre-release failure detection",
+      "Repeatable API deployment workflow"
+    ],
+    "techStack": [
+      "CI/CD Pipelines",
+      "REST APIs",
+      "Git",
+      "GitHub",
+      "Linux"
+    ],
+    "category": "DevOps and Automation",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": null,
+    "vercelDashboardUrl": null,
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 21,
+    "source": "resume",
+    "architectureNote": "Sourced from Charan_Kumar_Reddy_Resume_updated.pdf (no public repo/live URL provided in JSON).",
+    "challenges": [
+      "Automating reliable test gates prior to deployment."
+    ],
+    "results": [
+      "Identified build and test failures automatically before release."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "rest-api-health-checker",
+    "slug": "rest-api-health-checker",
+    "name": "REST API Health Checker",
+    "tagline": "API monitoring tool tracking availability, status codes, response times & failure logs",
+    "description": "An API monitoring tool that tracks endpoint availability, HTTP status codes, response times and failure logs.",
+    "problemStatement": "API downtime and latency spikes often go unnoticed until end users encounter failures.",
+    "proposedSolution": "Created an automated health probing utility recording response codes, latency metrics, and error logs.",
+    "features": [
+      "Endpoint uptime and HTTP status verification",
+      "Response time measurement",
+      "Structured failure logging for diagnostics"
+    ],
+    "techStack": [
+      "REST APIs",
+      "HTTP Monitoring",
+      "Node.js",
+      "Logging"
+    ],
+    "category": "Backend Development",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": null,
+    "vercelDashboardUrl": null,
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 22,
+    "source": "resume",
+    "architectureNote": "Sourced from Charan_Kumar_Reddy_Resume_updated.pdf.",
+    "challenges": [
+      "Distinguishing transient timeouts from persistent endpoint errors."
+    ],
+    "results": [
+      "Streamlined endpoint diagnostics via structured status and latency logs."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "it-incident-management-rca",
+    "slug": "it-incident-management-rca",
+    "name": "IT Incident Management & RCA Platform",
+    "tagline": "Log, assign & track IT incidents with root cause analysis and trend reporting",
+    "description": "A platform for logging, assigning and tracking IT incidents, performing root cause analysis and reporting incident trends.",
+    "problemStatement": "Ad-hoc incident handling makes recurring system failures difficult to trace and prevent.",
+    "proposedSolution": "Structured an end-to-end incident workflow with ownership assignment, RCA fields, and trend summaries.",
+    "features": [
+      "Incident logging, assignment, and status lifecycle tracking",
+      "Structured Root Cause Analysis (RCA) workflow",
+      "Operational incident trend reporting"
+    ],
+    "techStack": [
+      "Client-Server Architecture",
+      "SQL",
+      "REST APIs",
+      "Reporting"
+    ],
+    "category": "Enterprise Application",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": null,
+    "vercelDashboardUrl": null,
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 23,
+    "source": "resume",
+    "architectureNote": "Sourced from Charan_Kumar_Reddy_Resume_updated.pdf.",
+    "challenges": [
+      "Modeling clear state transitions and RCA accountability across incident lifecycles."
+    ],
+    "results": [
+      "Enabled structured tracking from incident intake to root cause resolution."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  },
+  {
+    "id": "it-knowledge-base",
+    "slug": "it-knowledge-base",
+    "name": "IT Knowledge Base",
+    "tagline": "Searchable technical troubleshooting guides for knowledge retrieval & reuse",
+    "description": "A searchable collection of technical troubleshooting guides designed for efficient knowledge retrieval and reuse.",
+    "problemStatement": "Repeated technical issues waste engineering time when troubleshooting steps are undocumented.",
+    "proposedSolution": "Built an organized, searchable repository of standardized troubleshooting articles and runbooks.",
+    "features": [
+      "Fast article search",
+      "Standardized troubleshooting guides",
+      "Reusable technical documentation"
+    ],
+    "techStack": [
+      "Knowledge Management",
+      "Technical Documentation",
+      "Search"
+    ],
+    "category": "Knowledge Management",
+    "status": "Completed",
+    "liveUrl": null,
+    "githubUrl": null,
+    "vercelDashboardUrl": null,
+    "screenshot": null,
+    "year": "2026",
+    "featured": false,
+    "published": true,
+    "order": 24,
+    "source": "resume",
+    "architectureNote": "Sourced from Charan_Kumar_Reddy_Resume_updated.pdf.",
+    "challenges": [
+      "Structuring technical articles for quick lookup during live incidents."
+    ],
+    "results": [
+      "Improved repeatability of troubleshooting procedures."
+    ],
+    "createdAt": "2026-12-02T16:02:29.142Z",
+    "updatedAt": "2026-12-02T16:02:29.142Z"
+  }
+]

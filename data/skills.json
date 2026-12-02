@@ -1,0 +1,420 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Programming Languages",
+    "description": "Primary language for AI/ML, computer vision, data analytics, and backend scripting.",
+    "relatedProjects": [
+      "ai-medical-chatbot",
+      "industrial-defect-detection-using-computer-vision",
+      "aircraft-predictive-maintenance-using-machine-learning"
+    ],
+    "iconKey": "code",
+    "published": true,
+    "order": 1
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "category": "Programming Languages",
+    "description": "Object-oriented programming, desktop applications, and DSA practice.",
+    "relatedProjects": [
+      "online-bus-booking-system"
+    ],
+    "iconKey": "coffee",
+    "published": true,
+    "order": 2
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "category": "Programming Languages",
+    "description": "Procedural programming, pointers, and memory foundations (Cisco C Essentials 1).",
+    "relatedProjects": [],
+    "iconKey": "cpu",
+    "published": true,
+    "order": 3
+  },
+  {
+    "id": "c",
+    "name": "C++",
+    "category": "Programming Languages",
+    "description": "Object-oriented programming, STL, and competitive DSA (Cisco C++ Advanced).",
+    "relatedProjects": [],
+    "iconKey": "cpu",
+    "published": true,
+    "order": 4
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "Programming Languages",
+    "description": "Relational querying, joins, aggregations, and schema design across MySQL and PostgreSQL.",
+    "relatedProjects": [
+      "aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts",
+      "online-bus-booking-system"
+    ],
+    "iconKey": "database",
+    "published": true,
+    "order": 5
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "Programming Languages",
+    "description": "Full-stack web development across React frontends and Express APIs.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno",
+      "swiggy-hackathon"
+    ],
+    "iconKey": "braces",
+    "published": true,
+    "order": 6
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "Programming Languages",
+    "description": "Type-safe React, Next.js, and Node.js application engineering.",
+    "relatedProjects": [
+      "aditya-learning-portel",
+      "bharat-healthconnect"
+    ],
+    "iconKey": "braces",
+    "published": true,
+    "order": 7
+  },
+  {
+    "id": "arrays-strings",
+    "name": "Arrays & Strings",
+    "category": "Data Structures & Algorithms",
+    "description": "Sliding window, two pointers, prefix sums, and string manipulation.",
+    "relatedProjects": [],
+    "iconKey": "binary",
+    "published": true,
+    "order": 8
+  },
+  {
+    "id": "linked-lists-stacks-queues",
+    "name": "Linked Lists, Stacks & Queues",
+    "category": "Data Structures & Algorithms",
+    "description": "Linear dynamic structures, monotonic stacks, and queue simulations.",
+    "relatedProjects": [],
+    "iconKey": "layers",
+    "published": true,
+    "order": 9
+  },
+  {
+    "id": "trees-graphs-hashing",
+    "name": "Trees, Graphs & Hashing",
+    "category": "Data Structures & Algorithms",
+    "description": "Traversals, shortest paths, hash maps, and hierarchical algorithms.",
+    "relatedProjects": [],
+    "iconKey": "network",
+    "published": true,
+    "order": 10
+  },
+  {
+    "id": "sorting-recursion-dynamic-programming",
+    "name": "Sorting, Recursion & Dynamic Programming",
+    "category": "Data Structures & Algorithms",
+    "description": "Divide-and-conquer, memoization, tabulation, and search optimization.",
+    "relatedProjects": [],
+    "iconKey": "cpu",
+    "published": true,
+    "order": 11
+  },
+  {
+    "id": "time-and-space-complexity",
+    "name": "Time and Space Complexity",
+    "category": "Data Structures & Algorithms",
+    "description": "Asymptotic Big-O analysis and optimal algorithm trade-offs.",
+    "relatedProjects": [],
+    "iconKey": "bar-chart",
+    "published": true,
+    "order": 12
+  },
+  {
+    "id": "classes-and-objects",
+    "name": "Classes and Objects",
+    "category": "Object-Oriented Programming",
+    "description": "Modular domain modeling across Java, C++, and Python.",
+    "relatedProjects": [
+      "online-bus-booking-system"
+    ],
+    "iconKey": "box",
+    "published": true,
+    "order": 13
+  },
+  {
+    "id": "encapsulation-abstraction",
+    "name": "Encapsulation & Abstraction",
+    "category": "Object-Oriented Programming",
+    "description": "Clean interfaces, access control, and modular separation of concerns.",
+    "relatedProjects": [
+      "online-bus-booking-system"
+    ],
+    "iconKey": "shield",
+    "published": true,
+    "order": 14
+  },
+  {
+    "id": "inheritance-polymorphism",
+    "name": "Inheritance & Polymorphism",
+    "category": "Object-Oriented Programming",
+    "description": "Extensible class hierarchies and runtime dispatch.",
+    "relatedProjects": [
+      "online-bus-booking-system"
+    ],
+    "iconKey": "git-branch",
+    "published": true,
+    "order": 15
+  },
+  {
+    "id": "machine-learning-classification",
+    "name": "Machine Learning & Classification",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "Supervised learning, evaluation metrics, and cross-validation.",
+    "relatedProjects": [
+      "aircraft-predictive-maintenance-using-machine-learning",
+      "pipelines-and-cross-validation"
+    ],
+    "iconKey": "brain",
+    "published": true,
+    "order": 16
+  },
+  {
+    "id": "generative-ai-large-language-models",
+    "name": "Generative AI & Large Language Models",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "LLM-powered enterprise Q&A, RAG workflows, and responsible AI.",
+    "relatedProjects": [
+      "frontend-4rky",
+      "bharatsahayak-ai-powered-government-scheme-assistant"
+    ],
+    "iconKey": "sparkles",
+    "published": true,
+    "order": 17
+  },
+  {
+    "id": "computer-vision-opencv",
+    "name": "Computer Vision & OpenCV",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "Industrial image defect detection and visual classification.",
+    "relatedProjects": [
+      "industrial-defect-detection-using-computer-vision"
+    ],
+    "iconKey": "eye",
+    "published": true,
+    "order": 18
+  },
+  {
+    "id": "predictive-maintenance",
+    "name": "Predictive Maintenance",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "Sensor telemetry modeling to forecast component failures.",
+    "relatedProjects": [
+      "aircraft-predictive-maintenance-using-machine-learning"
+    ],
+    "iconKey": "line-chart",
+    "published": true,
+    "order": 19
+  },
+  {
+    "id": "scikit-learn-weka",
+    "name": "Scikit-learn & WEKA",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "ML pipelines, KNN imputation, and classifier benchmarking.",
+    "relatedProjects": [
+      "student-performance-tracker",
+      "pipelines-and-cross-validation"
+    ],
+    "iconKey": "bar-chart",
+    "published": true,
+    "order": 20
+  },
+  {
+    "id": "gemini-api",
+    "name": "Gemini API",
+    "category": "Artificial Intelligence & Machine Learning",
+    "description": "AI-driven eligibility scoring and conversational assistance.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno",
+      "ai-medical-chatbot"
+    ],
+    "iconKey": "bot",
+    "published": true,
+    "order": 21
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "Frontend Development",
+    "description": "React 18 & Next.js interactive component interfaces.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno",
+      "aditya-learning-portel"
+    ],
+    "iconKey": "layout",
+    "published": true,
+    "order": 22
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "category": "Frontend Development",
+    "description": "Cross-platform mobile UI with live voting and coordinator controls.",
+    "relatedProjects": [
+      "thunder-thursday"
+    ],
+    "iconKey": "smartphone",
+    "published": true,
+    "order": 23
+  },
+  {
+    "id": "node-js-express-js",
+    "name": "Node.js & Express.js",
+    "category": "Backend Development",
+    "description": "Server-side JavaScript/TypeScript REST API services.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno",
+      "thunder-thursday"
+    ],
+    "iconKey": "server",
+    "published": true,
+    "order": 24
+  },
+  {
+    "id": "rest-apis-client-server-architecture",
+    "name": "REST APIs & Client-Server Architecture",
+    "category": "Backend Development",
+    "description": "Structured HTTP endpoints, health checks, and service boundaries.",
+    "relatedProjects": [
+      "rest-api-health-checker",
+      "cicd-pipeline-rest-api"
+    ],
+    "iconKey": "webhook",
+    "published": true,
+    "order": 25
+  },
+  {
+    "id": "jwt-authentication-role-based-access-control",
+    "name": "JWT Authentication & Role-Based Access Control",
+    "category": "Backend Development",
+    "description": "Stateless token auth and role-scoped authorization.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno"
+    ],
+    "iconKey": "shield",
+    "published": true,
+    "order": 26
+  },
+  {
+    "id": "mysql-postgresql",
+    "name": "MySQL & PostgreSQL",
+    "category": "Databases",
+    "description": "Relational databases, schema design, SQL joins, and CRUD operations.",
+    "relatedProjects": [
+      "thunder-thursday",
+      "online-bus-booking-system"
+    ],
+    "iconKey": "database",
+    "published": true,
+    "order": 27
+  },
+  {
+    "id": "mongodb-mongodb-atlas",
+    "name": "MongoDB & MongoDB Atlas",
+    "category": "Databases",
+    "description": "NoSQL document modeling, CRUD operations, and cloud clusters.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno"
+    ],
+    "iconKey": "layers",
+    "published": true,
+    "order": 28
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "category": "Databases",
+    "description": "Authentication, OTP login workflows, and Firestore cloud data.",
+    "relatedProjects": [
+      "thunder-thursday"
+    ],
+    "iconKey": "flame",
+    "published": true,
+    "order": 29
+  },
+  {
+    "id": "microsoft-excel-power-bi",
+    "name": "Microsoft Excel & Power BI",
+    "category": "Data Analytics",
+    "description": "Spreadsheet analytics and BI dashboard concepts.",
+    "relatedProjects": [
+      "aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts"
+    ],
+    "iconKey": "pie-chart",
+    "published": true,
+    "order": 30
+  },
+  {
+    "id": "pandas-numpy-matplotlib",
+    "name": "Pandas, NumPy & Matplotlib",
+    "category": "Data Analytics",
+    "description": "Data cleaning, exploratory data analysis (EDA), and visualization.",
+    "relatedProjects": [
+      "aviation-analytics-dashboard-using-python-sql-and-power-bi-concepts",
+      "aircraft-predictive-maintenance-using-machine-learning"
+    ],
+    "iconKey": "table",
+    "published": true,
+    "order": 31
+  },
+  {
+    "id": "google-cloud-git-github",
+    "name": "Google Cloud, Git & GitHub",
+    "category": "Cloud & Developer Tools",
+    "description": "Cloud AI tooling, version control, and collaborative workflows.",
+    "relatedProjects": [],
+    "iconKey": "cloud",
+    "published": true,
+    "order": 32
+  },
+  {
+    "id": "linux-ci-cd-pipelines-microsoft-office",
+    "name": "Linux, CI/CD Pipelines & Microsoft Office",
+    "category": "Cloud & Developer Tools",
+    "description": "Red Hat Linux administration, commit-triggered CI/CD, and Office suite.",
+    "relatedProjects": [
+      "cicd-pipeline-rest-api"
+    ],
+    "iconKey": "terminal",
+    "published": true,
+    "order": 33
+  },
+  {
+    "id": "team-leadership-communication",
+    "name": "Team Leadership & Communication",
+    "category": "Professional Skills",
+    "description": "Led three Aditya University mini-project teams and NSS outreach initiatives.",
+    "relatedProjects": [
+      "online-quiz-application-system-ijno",
+      "online-bus-booking-system",
+      "student-performance-tracker"
+    ],
+    "iconKey": "message-square",
+    "published": true,
+    "order": 34
+  },
+  {
+    "id": "problem-solving-time-management",
+    "name": "Problem Solving & Time Management",
+    "category": "Professional Skills",
+    "description": "Competitive coding discipline balanced with multi-project delivery.",
+    "relatedProjects": [],
+    "iconKey": "sparkles",
+    "published": true,
+    "order": 35
+  }
+]

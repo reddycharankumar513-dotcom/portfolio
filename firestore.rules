@@ -1,0 +1,106 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/administrators/$(request.auth.token.email)) &&
+        get(/databases/$(database)/documents/administrators/$(request.auth.token.email)).data.enabled == true;
+    }
+
+    function isPublished() {
+      return resource.data.published == true;
+    }
+
+    match /publicProfile/{docId} {
+      allow read: if docId == 'primary' || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /portfolioSettings/{docId} {
+      allow read: if docId == 'primary' || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /projects/{projectId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /skills/{skillId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /experiences/{expId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /education/{eduId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /certifications/{certId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /achievements/{achId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /socialLinks/{linkId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /resumes/{resumeId} {
+      allow read: if (resource.data.approvedPublic == true && isPublished()) || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /aiKnowledgeBase/{docId} {
+      allow read: if isPublished() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /contactMessages/{msgId} {
+      allow create: if request.resource.data.name is string
+        && request.resource.data.email is string
+        && request.resource.data.subject is string
+        && request.resource.data.message is string
+        && request.resource.data.name.size() > 1
+        && request.resource.data.message.size() >= 10;
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /analytics/{eventId} {
+      allow create: if request.resource.data.type is string;
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /aiSettings/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /integrationSettings/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /administrators/{email} {
+      allow read: if isSignedIn() && request.auth.token.email == email;
+      allow write: if isAdmin();
+    }
+
+    match /auditLogs/{logId} {
+      allow read, create: if isAdmin();
+      allow update, delete: if false;
+    }
+  }
+}

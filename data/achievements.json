@@ -1,0 +1,78 @@
+[
+  {
+    "id": "hacxlerate-epicg-recognition",
+    "title": "HacXLerate Hackathon Recognition (e.p.i.c.g Award Plaque)",
+    "category": "Hackathon",
+    "organization": "Aditya University · byteXL · KPMG",
+    "date": "2026",
+    "description": "Presented with an e.p.i.c.g recognition plaque during the HacXLerate 24-hour hackathon at Aditya University in collaboration with byteXL and KPMG.",
+    "highlights": [
+      "Photographed receiving the plaque alongside Aditya University leadership during the 24-hour HacXLerate event.",
+      "Demonstrated collaborative rapid prototyping under competitive hackathon timelines."
+    ],
+    "image": "/achievements/hacxlerate-award-1.jpeg",
+    "published": true,
+    "order": 1
+  },
+  {
+    "id": "swiggy-hackathon-participation",
+    "title": "Swiggy Hackathon Participation & Deployment",
+    "category": "Hackathon",
+    "organization": "Swiggy Hackathon",
+    "date": "2026",
+    "description": "Built and deployed a live web prototype for the Swiggy Hackathon challenge, shipping working source code on GitHub and production hosting on Vercel.",
+    "highlights": [
+      "Rapid full-stack prototyping",
+      "Live Vercel deployment (swiggy-hackathon.vercel.app)"
+    ],
+    "image": null,
+    "published": true,
+    "order": 2
+  },
+  {
+    "id": "aditya-mini-projects-team-leader",
+    "title": "Team Leader — Three Aditya University Mini-Projects",
+    "category": "Leadership",
+    "organization": "Aditya University",
+    "date": "2024 – 2026",
+    "description": "Served as Team Leader across three multi-student engineering mini-projects: Online Quiz Application, Online Bus Booking System, and Student Academic Performance Tracker.",
+    "highlights": [
+      "Coordinated task allocation, database integration, and final delivery across full-stack, desktop, and data-mining projects."
+    ],
+    "image": null,
+    "published": true,
+    "order": 3
+  },
+  {
+    "id": "nss-coordinator-aditya",
+    "title": "NSS Coordinator — Community & Campus Leadership",
+    "category": "Community",
+    "organization": "National Service Scheme (NSS), Aditya University",
+    "date": "2024 – Present",
+    "description": "Coordinated National Service Scheme community outreach drives and campus volunteer activities while balancing B.Tech AI & ML academics.",
+    "highlights": [
+      "Student volunteer coordination",
+      "Social awareness and outreach campaigns"
+    ],
+    "image": null,
+    "published": true,
+    "order": 4
+  },
+  {
+    "id": "dsa-competitive-coding-profiles",
+    "title": "Multi-Platform DSA & Competitive Coding Practice",
+    "category": "Competitive Coding",
+    "organization": "LeetCode · HackerRank · CodeChef · GeeksforGeeks",
+    "date": "Ongoing",
+    "description": "Consistent Data Structures & Algorithms practice across LeetCode, HackerRank, CodeChef, and GeeksforGeeks covering arrays, trees, graphs, dynamic programming, and complexity analysis.",
+    "highlights": [
+      "LeetCode: leetcode.com/u/charan2026",
+      "HackerRank: hackerrank.com/profile/24b11ai195",
+      "CodeChef: codechef.com/users/charan70",
+      "GeeksforGeeks: geeksforgeeks.org/profile/24b11az6df"
+    ],
+    "image": null,
+    "published": true,
+    "order": 5
+  }
+]

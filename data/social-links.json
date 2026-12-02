@@ -1,0 +1,72 @@
+[
+  {
+    "id": "github",
+    "platform": "GitHub",
+    "label": "GitHub",
+    "url": "https://github.com/reddycharankumar513-dotcom",
+    "handle": "reddycharankumar513-dotcom",
+    "category": "professional",
+    "published": true,
+    "order": 1
+  },
+  {
+    "id": "linkedin",
+    "platform": "LinkedIn",
+    "label": "LinkedIn",
+    "url": "https://linkedin.com/in/charan-kumar-reddy-kondavaripalli",
+    "handle": "charan-kumar-reddy-kondavaripalli",
+    "category": "professional",
+    "published": true,
+    "order": 2
+  },
+  {
+    "id": "email",
+    "platform": "Email",
+    "label": "Email",
+    "url": "mailto:charankumarreddy149@gmail.com",
+    "handle": "charankumarreddy149@gmail.com",
+    "category": "contact",
+    "published": true,
+    "order": 3
+  },
+  {
+    "id": "leetcode",
+    "platform": "LeetCode",
+    "label": "LeetCode",
+    "url": "https://leetcode.com/u/charan2026",
+    "handle": "charan2026",
+    "category": "coding",
+    "published": true,
+    "order": 4
+  },
+  {
+    "id": "hackerrank",
+    "platform": "HackerRank",
+    "label": "HackerRank",
+    "url": "https://hackerrank.com/profile/24b11ai195",
+    "handle": "24b11ai195",
+    "category": "coding",
+    "published": true,
+    "order": 5
+  },
+  {
+    "id": "codechef",
+    "platform": "CodeChef",
+    "label": "CodeChef",
+    "url": "https://codechef.com/users/charan70",
+    "handle": "charan70",
+    "category": "coding",
+    "published": true,
+    "order": 6
+  },
+  {
+    "id": "geeksforgeeks",
+    "platform": "GeeksforGeeks",
+    "label": "GeeksforGeeks",
+    "url": "https://geeksforgeeks.org/profile/24b11az6df",
+    "handle": "24b11az6df",
+    "category": "coding",
+    "published": true,
+    "order": 7
+  }
+]

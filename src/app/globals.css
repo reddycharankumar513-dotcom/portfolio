@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #050510;
+  --bg-secondary: #0f172a;
+  --accent-cyan: #00f5ff;
+  --accent-purple: #8b5cf6;
+  --accent-green: #00ff88;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --glass-bg: rgba(15, 23, 42, 0.58);
+  --glass-border: rgba(148, 163, 184, 0.16);
+  --grid-color: rgba(0, 245, 255, 0.05);
+}
+
+html[data-theme="futuristic"] {
+  --bg-primary: #040414;
+  --bg-secondary: #0c1230;
+  --accent-cyan: #00f5ff;
+  --accent-purple: #a855f7;
+  --accent-green: #22d3ee;
+  --glass-bg: rgba(10, 14, 42, 0.65);
+  --glass-border: rgba(0, 245, 255, 0.24);
+}
+
+html[data-theme="terminal"] {
+  --bg-primary: #020604;
+  --bg-secondary: #06120b;
+  --accent-cyan: #00ff88;
+  --accent-purple: #10b981;
+  --accent-green: #00ff88;
+  --text-primary: #e2ffe8;
+  --text-secondary: #7dd3a8;
+  --glass-bg: rgba(4, 15, 9, 0.85);
+  --glass-border: rgba(0, 255, 136, 0.26);
+  --grid-color: rgba(0, 255, 136, 0.06);
+}
+
+html[data-theme="glassmorphism"] {
+  --bg-primary: #070b1a;
+  --bg-secondary: #131c36;
+  --accent-cyan: #38bdf8;
+  --accent-purple: #c084fc;
+  --accent-green: #34d399;
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.18);
+}
+
+html[data-theme="recruiter"] {
+  --bg-primary: #090d16;
+  --bg-secondary: #111827;
+  --accent-cyan: #38bdf8;
+  --accent-purple: #818cf8;
+  --accent-green: #34d399;
+  --glass-bg: rgba(17, 24, 39, 0.9);
+  --glass-border: rgba(148, 163, 184, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+html[data-theme="terminal"] body {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-space), system-ui, sans-serif;
+}
+
+html[data-theme="terminal"] h1,
+html[data-theme="terminal"] h2,
+html[data-theme="terminal"] h3,
+html[data-theme="terminal"] .font-heading {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Glassmorphism surfaces */
+.glass-panel {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.72), rgba(5, 5, 16, 0.85));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 245, 255, 0.45);
+  box-shadow: 0 12px 40px -12px rgba(0, 245, 255, 0.2), 0 0 24px -8px rgba(139, 92, 246, 0.22);
+}
+
+/* Cyber grid background */
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.holo-gradient-text {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple), var(--accent-green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.animated-border-ring {
+  background: conic-gradient(from 0deg, var(--accent-cyan), var(--accent-purple), var(--accent-green), var(--accent-cyan));
+  animation: spinSlow 9s linear infinite;
+}
+
+@keyframes spinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+html[data-theme="recruiter"] *,
+html[data-theme="recruiter"] *::before,
+html[data-theme="recruiter"] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.12s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header, nav, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .glass-panel, .glass-card {
+    background: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+}

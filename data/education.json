@@ -1,0 +1,56 @@
+[
+  {
+    "id": "aditya-university",
+    "institution": "Aditya University",
+    "degree": "Bachelor of Technology",
+    "specialization": "Artificial Intelligence and Machine Learning",
+    "location": "Andhra Pradesh, India",
+    "startDate": "August 2024",
+    "endDate": "Expected 2028",
+    "score": "CGPA: 7.50",
+    "scoreNote": "Primary source: Charan_Kumar_Reddy_Resume_updated.pdf (earlier resume lists 7.49 with Sem 1–4 breakdown).",
+    "semesterScores": [
+      "Sem 1: 8.35",
+      "Sem 2: 7.95",
+      "Sem 3: 6.95",
+      "Sem 4: 6.70"
+    ],
+    "coursework": [
+      "Data Structures & Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Machine Learning & Data Mining",
+      "System Design Basics",
+      "Red Hat System Administration (RH124/RH134)"
+    ],
+    "activities": [
+      "Team Leader for three Aditya University mini-projects",
+      "NSS Coordinator",
+      "Hackathon participation and project-based learning"
+    ],
+    "published": true,
+    "order": 1
+  },
+  {
+    "id": "narayana-junior-college",
+    "institution": "Narayana Junior College",
+    "degree": "Intermediate (+2)",
+    "location": "Anantapur, Andhra Pradesh, India",
+    "startDate": "June 2022",
+    "endDate": "June 2024",
+    "score": "75.1%",
+    "published": true,
+    "order": 2
+  },
+  {
+    "id": "montessori-school",
+    "institution": "Montessori School",
+    "degree": "Secondary Education (10th)",
+    "location": "Anantapur, Andhra Pradesh, India",
+    "startDate": "June 2021",
+    "endDate": "April 2022",
+    "score": "66.6%",
+    "published": true,
+    "order": 3
+  }
+]

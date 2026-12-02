@@ -1,0 +1,37 @@
+{
+  "id": "primary",
+  "fullName": "Charan Kumar Reddy Kondavaripalli",
+  "displayName": "Charan Kumar Reddy",
+  "title": "AI/ML Engineering Student | Full-Stack Developer | Aspiring Software Engineer",
+  "roles": [
+    "AI/ML Engineering Student",
+    "Full-Stack Developer",
+    "Aspiring Software Engineer",
+    "Python Developer",
+    "Java Developer",
+    "Machine Learning Enthusiast",
+    "Data Analytics Enthusiast"
+  ],
+  "summary": "I am a B.Tech Artificial Intelligence and Machine Learning student at Aditya University with a strong foundation in data structures, object-oriented programming, database systems and software engineering. I build full-stack applications, intelligent systems, APIs and data analytics solutions using modern technologies.",
+  "careerObjective": "Seeking software engineering internship opportunities to develop reliable, well-designed software systems and contribute to collaborative engineering teams.",
+  "location": "Anantapur, Andhra Pradesh, India",
+  "email": "charankumarreddy149@gmail.com",
+  "phoneDisplay": "+91 94409 17281",
+  "showPhonePublicly": false,
+  "availabilityStatus": "Seeking Software Engineering & AI/ML Internships",
+  "openToRoles": [
+    "Software Engineering Intern",
+    "AI / ML Intern",
+    "Full-Stack Developer Intern"
+  ],
+  "profileImage": "/images/profile-studio.png",
+  "secondaryProfileImage": "/images/profile-library.jpg",
+  "resumeUrl": "/resume/Charan_Kumar_Reddy_Resume_updated.pdf",
+  "previousResumeUrl": "/resume/Charan_Kumar_Reddy_Resume.pdf",
+  "resumeLastUpdated": "2026",
+  "resumeVersion": "Updated Resume (2026)",
+  "githubUsername": "reddycharankumar513-dotcom",
+  "linkedinUrl": "https://linkedin.com/in/charan-kumar-reddy-kondavaripalli",
+  "published": true,
+  "updatedAt": "2026-12-02T16:02:29.142Z"
+}
