@@ -1,6 +1,11 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
+import Lenis from "lenis";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export type PortfolioTheme = "hybrid" | "futuristic" | "terminal" | "glassmorphism" | "recruiter";
 
@@ -13,7 +18,10 @@ interface ThemeContextValue {
   setTerminalOpen: (open: boolean) => void;
   assistantOpen: boolean;
   setAssistantOpen: (open: boolean) => void;
+  menuOpen: boolean;
+  setMenuOpen: (open: boolean) => void;
   reducedMotion: boolean;
+  isRecruiterMode: boolean;
 }
 
 const ThemeContext = createContext<ThemeContextValue | null>(null);
@@ -31,6 +39,7 @@ export function PortfolioThemeProvider({
   const [commandOpen, setCommandOpen] = useState(false);
   const [terminalOpen, setTerminalOpen] = useState(false);
   const [assistantOpen, setAssistantOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
 
   useEffect(() => {
@@ -49,6 +58,31 @@ export function PortfolioThemeProvider({
     return () => mq.removeEventListener("change", handler);
   }, [defaultTheme]);
 
+  // Lenis smooth scroll in cinematic modes (disabled for reduced motion or recruiter mode)
+  useEffect(() => {
+    if (reducedMotion || theme === "recruiter") return;
+    const lenis = new Lenis({
+      duration: 1.0,
+      smoothWheel: true,
+      wheelMultiplier: 0.95,
+    });
+
+    lenis.on("scroll", ScrollTrigger.update);
+
+    let rafId = 0;
+    const raf = (time: number) => {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    };
+    rafId = requestAnimationFrame(raf);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      lenis.off("scroll", ScrollTrigger.update);
+      lenis.destroy();
+    };
+  }, [reducedMotion, theme]);
+
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -57,6 +91,8 @@ export function PortfolioThemeProvider({
       } else if ((e.metaKey || e.ctrlKey) && e.key === "`") {
         e.preventDefault();
         setTerminalOpen((prev) => !prev);
+      } else if (e.key === "Escape") {
+        setMenuOpen(false);
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -80,7 +116,10 @@ export function PortfolioThemeProvider({
         setTerminalOpen,
         assistantOpen,
         setAssistantOpen,
+        menuOpen,
+        setMenuOpen,
         reducedMotion,
+        isRecruiterMode: theme === "recruiter",
       }}
     >
       {children}

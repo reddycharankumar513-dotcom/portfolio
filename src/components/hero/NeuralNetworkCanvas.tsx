@@ -22,7 +22,12 @@ export function NeuralNetworkCanvas() {
     // Test WebGL support gracefully
     let renderer: THREE.WebGLRenderer | null = null;
     try {
-      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true,
+        powerPreference: "default",
+        failIfMajorPerformanceCaveat: false,
+      });
     } catch {
       setFallbackMode(true);
       return;
@@ -32,7 +37,7 @@ export function NeuralNetworkCanvas() {
     const width = container.clientWidth || window.innerWidth;
     const height = container.clientHeight || window.innerHeight;
 
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.setSize(width, height);
     container.innerHTML = "";
     container.appendChild(renderer.domElement);
@@ -166,10 +171,13 @@ export function NeuralNetworkCanvas() {
     window.addEventListener("resize", onResize);
 
     let animId = 0;
+    let isDisposed = false;
     const clock = new THREE.Clock();
 
     const animate = () => {
+      if (isDisposed) return;
       animId = requestAnimationFrame(animate);
+      if (document.hidden) return;
       const elapsed = clock.getElapsedTime();
 
       group.rotation.y += (targetX * 0.65 - group.rotation.y) * 0.04 + 0.0012;
@@ -200,6 +208,7 @@ export function NeuralNetworkCanvas() {
     animate();
 
     return () => {
+      isDisposed = true;
       cancelAnimationFrame(animId);
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("resize", onResize);

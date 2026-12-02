@@ -1,6 +1,6 @@
 # Portfolio Data Import & Normalization Report
 
-- **Generated At**: 2026-12-02T16:02:29.142Z
+- **Generated At**: 2026-12-02T16:33:02.830Z
 - **Source Workspace Folder**: `portfolio-main/` (39 original files preserved untouched)
 - **Total Normalized Projects**: 24 (17 live Vercel URLs, deduplicated from 20 JSON rows + 6 resume/HTML projects)
 - **Total Verified Certifications**: 24 (18 original digital badge PNGs + 6 resume-verified credentials)

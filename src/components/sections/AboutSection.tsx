@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, Layers, ShieldCheck, Terminal, Trophy } from "lucide-react";
-import { ProfileFrame } from "@/components/common/ProfileFrame";
+import { ArrowUpRight, Terminal } from "lucide-react";
+import { Tilt3D } from "@/components/common/Tilt3D";
 import type { Profile } from "@/lib/schemas";
 
 export function AboutSection({
@@ -18,170 +19,139 @@ export function AboutSection({
     totalSkills: number;
   };
 }) {
-  return (
-    <section id="about" data-section="about" className="px-4 py-20 sm:px-6">
-      <div className="mx-auto max-w-7xl space-y-10">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <p className="font-mono-code text-xs uppercase tracking-widest text-[#00F5FF]">
-              01 // Developer Identity
-            </p>
-            <h2 className="font-heading text-3xl sm:text-4xl font-bold text-slate-100 mt-1">
-              About Me
-            </h2>
-          </div>
-          <Link
-            href="/about"
-            className="font-mono-code text-xs text-cyan-300 hover:underline"
-          >
-            Open Full About Profile →
-          </Link>
-        </div>
+  const highlights = [
+    { label: "Published Projects", value: String(stats.totalProjects).padStart(2, "0"), accent: "text-[#050505]" },
+    { label: "Verified Certifications", value: String(stats.totalCertifications).padStart(2, "0"), accent: "text-[#050505]" },
+    { label: "Coding & Dev Profiles", value: "06", accent: "text-[#00E5FF]" },
+    { label: "Live Vercel Apps", value: String(stats.liveProjects).padStart(2, "0"), accent: "text-[#00FF88]" },
+    { label: "Completed AI Traineeship", value: String(stats.completedInternships).padStart(2, "0"), accent: "text-[#F5F5F0]" },
+  ];
 
-        <div className="grid gap-6 lg:grid-cols-12">
-          {/* Glassmorphism Profile Card */}
-          <div className="glass-card rounded-2xl p-6 sm:p-8 lg:col-span-7 space-y-6">
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
-              <ProfileFrame
-                src={profile.profileImage}
-                alt={profile.fullName}
-                size="sm"
-              />
-              <div>
-                <h3 className="font-heading text-xl font-bold text-white">
-                  {profile.fullName}
-                </h3>
-                <p className="text-sm text-cyan-300 mt-0.5">{profile.title}</p>
-                <p className="text-xs text-slate-400 mt-1">
-                  Aditya University · B.Tech AI &amp; ML (August 2024 – Expected 2028) · {profile.location}
-                </p>
+  return (
+    <section
+      id="about"
+      data-chapter="about"
+      className="bg-[#050505] overflow-hidden"
+    >
+      <div className="paper-band paper-cut-top px-4 pt-20 pb-16 sm:px-6 lg:px-10">
+        <div className="mx-auto max-w-7xl space-y-12">
+          {/* Chapter Header */}
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b border-black/15 pb-6">
+            <div>
+              <p className="font-mono-code text-xs uppercase tracking-widest text-zinc-600">
+                02 — ABOUT ME
+              </p>
+              <h2 className="font-heading text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#050505] mt-1">
+                Engineering Mindset.{" "}
+                <span className="font-serif-editorial italic font-normal text-zinc-700 lowercase">
+                  grounded in fundamentals.
+                </span>
+              </h2>
+            </div>
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-1.5 border border-black/25 bg-white px-4 py-2 font-mono-code text-xs uppercase tracking-wider text-[#050505] hover:bg-[#050505] hover:text-[#F5F5F0] transition-colors"
+            >
+              <span>Full Profile Page</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+
+          {/* Asymmetric Editorial Grid */}
+          <div className="grid gap-10 lg:grid-cols-12 items-start">
+            {/* Portrait & Vertical Label */}
+            <div className="lg:col-span-4 flex gap-4 items-start">
+              <span
+                aria-hidden="true"
+                className="hidden sm:block font-mono-code text-[10px] uppercase tracking-[0.25em] text-zinc-500 [writing-mode:vertical-rl] rotate-180 pt-2"
+              >
+                ADITYA UNIVERSITY · B.TECH AI &amp; ML
+              </span>
+              <div className="w-full space-y-4 stage-3d" data-animate-3d>
+                <Tilt3D maxTilt={8} scaleOnHover={1.015}>
+                  <div className="relative aspect-[4/5] w-full overflow-hidden border-2 border-[#050505] bg-[#101014] shadow-[6px_6px_0px_#050505]">
+                    <Image
+                      src={profile.secondaryProfileImage || profile.profileImage}
+                      alt={profile.fullName}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 360px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </Tilt3D>
+                <div className="card-3d border border-black/20 bg-[#050505] text-[#F5F5F0] p-4 font-mono-code text-xs space-y-1.5">
+                  <p className="text-[#00FF88] flex items-center gap-1.5">
+                    <Terminal className="h-3.5 w-3.5" />
+                    <span>{profile.displayName}</span>
+                  </p>
+                  <p className="text-zinc-400">Location: {profile.location}</p>
+                  <p className="text-zinc-400">Email: {profile.email}</p>
+                </div>
               </div>
             </div>
 
-            <div className="space-y-3 text-sm text-slate-300 leading-relaxed">
-              <p>
+            {/* Narrative + Dynamic Verified Metrics */}
+            <div className="lg:col-span-8 space-y-8">
+              <p className="font-heading text-xl sm:text-3xl font-semibold leading-snug text-[#050505]">
                 I am an Artificial Intelligence and Machine Learning undergraduate at Aditya University,
                 passionate about software engineering, intelligent applications and solving real-world
                 problems through technology.
               </p>
-              <p>
-                My technical interests include full-stack development, machine learning, computer vision,
-                REST API development, database systems and data analytics. I continuously strengthen my
-                problem-solving skills through competitive programming and hands-on project development.
-              </p>
-              <p>
-                I have experience leading academic project teams and developing applications involving
-                authentication, role-based access control, automated workflows, predictive analytics and
-                AI-powered features.
-              </p>
-              <p className="text-slate-200">
-                My goal is to grow as a software and AI engineer while contributing to reliable,
-                scalable and meaningful technology solutions.
-              </p>
-            </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-[#00F5FF]">
-                  {stats.totalProjects}
+              <div className="grid gap-6 sm:grid-cols-2 text-sm text-zinc-800 leading-relaxed">
+                <p>
+                  My technical interests include full-stack development, machine learning, computer vision,
+                  REST API development, database systems and data analytics. I continuously strengthen my
+                  problem-solving skills through competitive programming and hands-on project development.
                 </p>
-                <p className="text-xs text-slate-400">Total Projects</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-purple-300">
-                  {stats.totalCertifications}
+                <p>
+                  I have experience leading academic project teams and developing applications involving
+                  authentication, role-based access control, automated workflows, predictive analytics and
+                  AI-powered features. My goal is to grow as a software and AI engineer while contributing
+                  to reliable, scalable and meaningful technology solutions.
                 </p>
-                <p className="text-xs text-slate-400">Certifications</p>
               </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-[#00FF88]">
-                  {stats.completedInternships}
-                </p>
-                <p className="text-xs text-slate-400">AI Traineeship</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-amber-300">
-                  {stats.hackathonsParticipated}
-                </p>
-                <p className="text-xs text-slate-400">Hackathons Logged</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-cyan-200">
-                  {stats.liveProjects}
-                </p>
-                <p className="text-xs text-slate-400">Live Deployments</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3">
-                <p className="font-heading text-2xl font-bold text-emerald-300">
-                  {stats.totalSkills}
-                </p>
-                <p className="text-xs text-slate-400">Verified Skills</p>
-              </div>
-            </div>
-          </div>
 
-          {/* Terminal-Inspired System Readout */}
-          <div className="glass-panel rounded-2xl overflow-hidden lg:col-span-5 flex flex-col border border-emerald-500/30">
-            <div className="flex items-center justify-between border-b border-slate-800 bg-black/80 px-4 py-2.5">
-              <div className="flex items-center gap-2 font-mono-code text-xs text-[#00FF88]">
-                <Terminal className="h-3.5 w-3.5" />
-                <span>visitor@charan-portfolio:~$ cat about.json</span>
+              {/* Verified Numerical Highlights Strip */}
+              <div data-animate-3d className="grid grid-cols-2 sm:grid-cols-5 border border-[#050505] divide-y sm:divide-y-0 sm:divide-x divide-black/15">
+                {highlights.map((h, idx) => (
+                  <div
+                    key={h.label}
+                    className={`card-3d p-4 ${idx >= 2 ? "bg-[#050505] text-[#F5F5F0]" : "bg-white"}`}
+                  >
+                    <p className={`dot-matrix-counter font-mono-code text-3xl font-bold ${h.accent}`}>
+                      {h.value}
+                    </p>
+                    <p
+                      className={`font-mono-code text-[10px] uppercase tracking-wider mt-1 ${
+                        idx >= 2 ? "text-zinc-400" : "text-zinc-600"
+                      }`}
+                    >
+                      {h.label}
+                    </p>
+                  </div>
+                ))}
               </div>
-              <span className="font-mono-code text-[10px] text-slate-500">VERIFIED</span>
-            </div>
 
-            <div className="p-5 font-mono-code text-xs space-y-3 bg-black/75 flex-1 text-slate-300">
-              <div>
-                <span className="text-purple-400">&quot;focus_areas&quot;</span>: [
-                <div className="pl-4 text-[#00FF88]">
-                  &quot;Full-Stack Development &amp; REST APIs&quot;,<br />
-                  &quot;Machine Learning &amp; Computer Vision&quot;,<br />
-                  &quot;Generative AI &amp; LLMs&quot;,<br />
-                  &quot;Database Systems &amp; Data Analytics&quot;
-                </div>
-                ],
-              </div>
-              <div>
-                <span className="text-purple-400">&quot;education&quot;</span>:{" "}
-                <span className="text-cyan-300">
-                  &quot;B.Tech AI &amp; ML @ Aditya University (CGPA 7.50)&quot;
-                </span>
-              </div>
-              <div>
-                <span className="text-purple-400">&quot;experience&quot;</span>:{" "}
-                <span className="text-cyan-300">
-                  &quot;Artificial Intelligence Trainee @ Eduexpose Pvt. Ltd.&quot;
-                </span>
-              </div>
-              <div>
-                <span className="text-purple-400">&quot;objective&quot;</span>:{" "}
-                <span className="text-amber-300">&quot;{profile.careerObjective}&quot;</span>
-              </div>
-              <div className="pt-3 border-t border-slate-800 grid grid-cols-2 gap-2">
-                <Link
-                  href="/experience"
-                  className="flex items-center gap-1.5 rounded-lg border border-slate-800 bg-slate-900/70 px-3 py-2 text-slate-200 hover:border-cyan-400/50"
-                >
-                  <Layers className="h-3.5 w-3.5 text-cyan-400" /> Experience
-                </Link>
-                <Link
-                  href="/education"
-                  className="flex items-center gap-1.5 rounded-lg border border-slate-800 bg-slate-900/70 px-3 py-2 text-slate-200 hover:border-cyan-400/50"
-                >
-                  <GraduationCap className="h-3.5 w-3.5 text-purple-400" /> Education
-                </Link>
-                <Link
-                  href="/certifications"
-                  className="flex items-center gap-1.5 rounded-lg border border-slate-800 bg-slate-900/70 px-3 py-2 text-slate-200 hover:border-cyan-400/50"
-                >
-                  <ShieldCheck className="h-3.5 w-3.5 text-[#00FF88]" /> Badges ({stats.visualBadges})
-                </Link>
-                <Link
-                  href="/achievements"
-                  className="flex items-center gap-1.5 rounded-lg border border-slate-800 bg-slate-900/70 px-3 py-2 text-slate-200 hover:border-cyan-400/50"
-                >
-                  <Trophy className="h-3.5 w-3.5 text-amber-300" /> Achievements
-                </Link>
+              {/* Verified Focus Matrix */}
+              <div className="border-t border-black/15 pt-6 flex flex-wrap gap-2">
+                {[
+                  "Software Engineering",
+                  "Artificial Intelligence",
+                  "Machine Learning",
+                  "Data Structures & Algorithms",
+                  "Database Systems",
+                  "Full-Stack Development",
+                  "REST API Development",
+                  "Data Analytics",
+                ].map((tag) => (
+                  <span
+                    key={tag}
+                    className="border border-black/20 bg-white px-3 py-1.5 font-mono-code text-xs text-[#050505]"
+                  >
+                    {tag}
+                  </span>
+                ))}
               </div>
             </div>
           </div>

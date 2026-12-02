@@ -3,12 +3,11 @@ import { Github, Terminal } from "lucide-react";
 import { getAllPublicPortfolioData, getCodingProfileEntries } from "@/lib/portfolio-data";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { AboutSection } from "@/components/sections/AboutSection";
-import { SkillsBentoSection } from "@/components/sections/SkillsBentoSection";
-import { ProjectsShowcaseSection } from "@/components/sections/ProjectsShowcaseSection";
-import { ExperienceTimelineSection } from "@/components/sections/ExperienceTimelineSection";
-import { EducationSection } from "@/components/sections/EducationSection";
-import { CertificationsGallerySection } from "@/components/sections/CertificationsGallerySection";
-import { AchievementsSection } from "@/components/sections/AchievementsSection";
+import { SelectedWorkShowcase } from "@/components/sections/SelectedWorkShowcase";
+import { TechnicalExpertiseSection } from "@/components/sections/TechnicalExpertiseSection";
+import { EngineeringProcessSection } from "@/components/sections/EngineeringProcessSection";
+import { CareerTimelineSection } from "@/components/sections/CareerTimelineSection";
+import { RecognitionExhibitionSection } from "@/components/sections/RecognitionExhibitionSection";
 import { CodingProfilesPreview } from "@/components/coding/CodingProfilesPreview";
 import { InteractiveTerminal } from "@/components/terminal/InteractiveTerminal";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -18,10 +17,10 @@ export default async function HomePage() {
     getAllPublicPortfolioData(),
     getCodingProfileEntries(false),
   ]);
-  const codingLinks = data.socialLinks.filter((s) => s.category === "coding");
 
   return (
-    <div className="space-y-4">
+    <div>
+      {/* 01 — Introduction */}
       <HeroSection
         profile={data.profile}
         stats={{
@@ -32,47 +31,59 @@ export default async function HomePage() {
         }}
       />
 
+      {/* 02 — About Me */}
       <AboutSection profile={data.profile} stats={data.stats} />
 
-      <SkillsBentoSection skills={data.skills} projects={data.projects} />
+      {/* 03 — Selected Work */}
+      <SelectedWorkShowcase projects={data.projects} />
 
-      <ProjectsShowcaseSection projects={data.projects} previewLimit={9} />
+      {/* 04 — Technical Expertise */}
+      <TechnicalExpertiseSection skills={data.skills} projects={data.projects} />
 
-      <ExperienceTimelineSection experience={data.experience} />
+      {/* 05 — Engineering Process (Mission Control) */}
+      <EngineeringProcessSection />
 
-      <EducationSection education={data.education} />
+      {/* 06 — Experience & Education */}
+      <CareerTimelineSection experience={data.experience} education={data.education} />
 
-      <CertificationsGallerySection certifications={data.certifications} previewLimit={8} />
+      {/* 07 — Certifications & Achievements */}
+      <RecognitionExhibitionSection
+        certifications={data.certifications}
+        achievements={data.achievements}
+      />
 
-      <AchievementsSection achievements={data.achievements} codingLinks={codingLinks} />
-
+      {/* 08 — Coding Profiles */}
       <CodingProfilesPreview profiles={codingProfiles} />
 
-      {/* Interactive Terminal Section */}
-      <section id="terminal" data-section="terminal" className="px-4 py-20 sm:px-6 bg-[#070818]/60">
+      {/* 09 — Developer Terminal */}
+      <section
+        id="terminal"
+        data-chapter="terminal"
+        className="bg-[#050505] border-t border-white/10 px-4 py-20 sm:px-6 lg:px-10"
+      >
         <div className="mx-auto max-w-6xl space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/10 pb-5">
             <div>
               <p className="font-mono-code text-xs uppercase tracking-widest text-[#00FF88]">
-                09 // Interactive Developer Terminal
+                09 — DEVELOPER TERMINAL
               </p>
-              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-slate-100 mt-1">
-                Portfolio OS Terminal
+              <h2 className="font-heading text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#F5F5F0] mt-1">
+                Interactive Shell
               </h2>
-              <p className="text-sm text-slate-400 mt-1">
-                Query Charan&apos;s verified projects, skills, badges, coding profiles, and resume right from the command line.
+              <p className="text-sm text-zinc-400 mt-1">
+                Query verified projects, skills, certifications, coding profiles, and resume using CLI commands.
               </p>
             </div>
             <div className="flex gap-3">
               <Link
                 href="/terminal"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-500/35 bg-emerald-500/10 px-4 py-2 text-xs font-mono-code text-[#00FF88] hover:bg-emerald-500/20"
+                className="inline-flex items-center gap-1.5 border border-[#00FF88]/40 bg-[#00FF88]/10 px-4 py-2 font-mono-code text-xs text-[#00FF88] hover:bg-[#00FF88]/20"
               >
-                <Terminal className="h-3.5 w-3.5" /> Full Terminal Page
+                <Terminal className="h-3.5 w-3.5" /> Full Terminal
               </Link>
               <Link
                 href="/coding-profiles"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-400/35 bg-cyan-400/10 px-4 py-2 text-xs font-mono-code text-cyan-300 hover:bg-cyan-400/20"
+                className="inline-flex items-center gap-1.5 border border-[#00E5FF]/40 bg-[#00E5FF]/10 px-4 py-2 font-mono-code text-xs text-[#00E5FF] hover:bg-[#00E5FF]/20"
               >
                 <Github className="h-3.5 w-3.5" /> Coding Analytics
               </Link>
@@ -95,6 +106,7 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* 10 — Contact */}
       <ContactSection profile={data.profile} socialLinks={data.socialLinks} />
     </div>
   );

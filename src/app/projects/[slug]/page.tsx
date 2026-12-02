@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
+  ArrowRight,
   CheckCircle2,
   Cpu,
   ExternalLink,
@@ -45,8 +46,12 @@ export default async function ProjectDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = await getProjectBySlug(slug);
+  const allProjects = await getProjects(false);
+  const idx = allProjects.findIndex((p) => p.slug === slug);
+  const project = idx >= 0 ? allProjects[idx] : await getProjectBySlug(slug);
   if (!project) notFound();
+  const prevProject = idx > 0 ? allProjects[idx - 1] : allProjects[allProjects.length - 1];
+  const nextProject = idx >= 0 && idx < allProjects.length - 1 ? allProjects[idx + 1] : allProjects[0];
 
   const softwareJsonLd = {
     "@context": "https://schema.org",
@@ -215,6 +220,39 @@ export default async function ProjectDetailPage({
               ))}
             </ul>
           </div>
+        </div>
+
+        {/* Next / Previous Case Study Navigation */}
+        <div className="grid gap-4 sm:grid-cols-2 pt-4 border-t border-white/10">
+          {prevProject && prevProject.slug !== project.slug ? (
+            <Link
+              href={`/projects/${prevProject.slug}`}
+              className="border border-white/15 bg-[#101014] p-5 hover:border-[#00E5FF] transition-colors"
+            >
+              <span className="font-mono-code text-[10px] uppercase text-zinc-400 flex items-center gap-1.5">
+                <ArrowLeft className="h-3 w-3" /> Previous Case Study
+              </span>
+              <p className="font-heading text-lg font-bold text-[#F5F5F0] mt-1">
+                {prevProject.name}
+              </p>
+            </Link>
+          ) : (
+            <div />
+          )}
+
+          {nextProject && nextProject.slug !== project.slug ? (
+            <Link
+              href={`/projects/${nextProject.slug}`}
+              className="border border-white/15 bg-[#101014] p-5 text-right hover:border-[#00E5FF] transition-colors"
+            >
+              <span className="font-mono-code text-[10px] uppercase text-[#00E5FF] inline-flex items-center gap-1.5">
+                Next Case Study <ArrowRight className="h-3 w-3" />
+              </span>
+              <p className="font-heading text-lg font-bold text-[#F5F5F0] mt-1">
+                {nextProject.name}
+              </p>
+            </Link>
+          ) : null}
         </div>
       </div>
     </article>

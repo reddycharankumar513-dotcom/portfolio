@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("Portfolio End-to-End Verification", () => {
-  test("homepage loads personalized data, hero CTAs, profile portrait, and has no horizontal overflow", async ({
+  test("homepage loads personalized editorial chapters, TVS Credit E.P.I.C Season 8, profile portrait, and has no horizontal overflow", async ({
     page,
   }) => {
     const consoleErrors: string[] = [];
@@ -16,11 +16,10 @@ test.describe("Portfolio End-to-End Verification", () => {
       await skipBtn.click();
     }
 
-    await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "Building Intelligent Systems."
-    );
-    await expect(page.getByText("Charan Kumar Reddy Kondavaripalli").first()).toBeVisible();
-    await expect(page.getByRole("button", { name: /Launch Terminal/i })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("CHARAN");
+    await expect(page.getByText("BUILDING INTELLIGENT SYSTEMS.")).toBeVisible();
+    await expect(page.getByText("Top 9 Campus Ambassador Across India — TVS Credit E.P.I.C Season 8")).toBeVisible();
+    await expect(page.getByText("FROM IDEA TO DEPLOYMENT", { exact: false })).toBeVisible();
 
     const heroImg = page.locator("img[alt*='Charan Kumar Reddy']").first();
     await expect(heroImg).toBeVisible();
@@ -35,9 +34,20 @@ test.describe("Portfolio End-to-End Verification", () => {
     expect(consoleErrors).toEqual([]);
   });
 
-  test("projects, detail page, certifications badges, terminal prompt, and resume routes work", async ({
+  test("full-screen menu, projects, detail page, certifications badges, terminal prompt, coding profiles, and resume work", async ({
     page,
   }) => {
+    await page.goto("/", { waitUntil: "networkidle" });
+
+    const skipBtn = page.getByRole("button", { name: /skip/i });
+    if (await skipBtn.isVisible().catch(() => false)) {
+      await skipBtn.click();
+    }
+
+    await page.getByRole("button", { name: /Open menu/i }).click();
+    await expect(page.getByRole("dialog", { name: "Full-Screen Chapter Navigation" })).toBeVisible();
+    await page.keyboard.press("Escape");
+
     await page.goto("/projects", { waitUntil: "networkidle" });
     await expect(page.getByRole("heading", { name: /Projects Showcase/i })).toBeVisible();
     await expect(page.getByRole("link", { name: /Explore Project Details/i }).first()).toBeVisible();
@@ -96,11 +106,11 @@ test.describe("Portfolio End-to-End Verification", () => {
     await expect(page.getByRole("dialog", { name: "Global Command Palette" })).toBeVisible();
     await page.keyboard.press("Escape");
 
-    await page.getByLabel(/Full Name/i).fill("Playwright Reviewer");
-    await page.getByLabel(/Email Address/i).fill("reviewer@example.com");
-    await page.getByLabel(/Subject/i).fill("Portfolio Verification");
-    await page.getByLabel(/Message/i).fill("Testing end-to-end contact submission validation.");
-    await page.getByRole("button", { name: /Send Message/i }).click();
+    await page.getByLabel(/01 — Name/i).fill("Playwright Reviewer");
+    await page.getByLabel(/02 — Email/i).fill("reviewer@example.com");
+    await page.getByLabel(/05 — Subject/i).fill("Portfolio Verification");
+    await page.getByLabel(/06 — Message/i).fill("Testing end-to-end contact submission validation.");
+    await page.getByRole("button", { name: /Send Inquiry/i }).click();
 
     await expect(page.getByRole("status")).toContainText(/Message|saved|session/i);
   });

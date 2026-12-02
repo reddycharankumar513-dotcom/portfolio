@@ -3,6 +3,8 @@
 import React from "react";
 import { PortfolioThemeProvider, usePortfolioTheme } from "@/components/providers/PortfolioThemeProvider";
 import { OsBootLoader } from "@/components/os/OsBootLoader";
+import { CustomCursor } from "@/components/common/CustomCursor";
+import { Scroll3DDirector } from "@/components/common/Scroll3DDirector";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CommandPalette } from "@/components/command/CommandPalette";
@@ -18,7 +20,7 @@ function TerminalModalHost({ data }: { data: TerminalDataBundle }) {
       role="dialog"
       aria-modal="true"
       aria-label="Interactive Developer Terminal"
-      className="fixed inset-0 z-[85] flex items-center justify-center bg-black/80 backdrop-blur-md p-4"
+      className="fixed inset-0 z-[85] flex items-center justify-center bg-black/85 backdrop-blur-md p-4"
       onClick={() => setTerminalOpen(false)}
     >
       <div className="w-full max-w-4xl" onClick={(e) => e.stopPropagation()}>
@@ -39,9 +41,12 @@ export function PortfolioShell({
 }) {
   return (
     <PortfolioThemeProvider defaultTheme={defaultTheme}>
+      <div className="film-grain-overlay" aria-hidden="true" />
+      <CustomCursor />
+      <Scroll3DDirector />
       <OsBootLoader />
       <Navbar resumeUrl={data.profile.resumeUrl} />
-      <main className="min-h-screen pt-20">{children}</main>
+      <main className="min-h-screen pt-14">{children}</main>
       <Footer profile={data.profile} socialLinks={data.socialLinks} />
       <CommandPalette data={data} />
       <TerminalModalHost data={data} />
